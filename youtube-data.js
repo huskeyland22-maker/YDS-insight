@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.11.29 21:17 KST (자동 업데이트)",
+  "updatedAt": "2026.11.30 03:22 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=IWAjwS89Zu8",
-      "thumbUrl": "https://i.ytimg.com/vi/IWAjwS89Zu8/hqdefault.jpg",
-      "videoTitle": "김광석 - 겨울꽃 \"위로도 되지 안는 위로라도\" (공연2027, 뮤직비디오, 공연2026) [경제읽어주는남자(김광석TV)]",
-      "publishedAt": "2026-11-29T09:38:03+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=y6SrXYJt5Ik",
+      "thumbUrl": "https://i.ytimg.com/vi/y6SrXYJt5Ik/hqdefault.jpg",
+      "videoTitle": "[🔴생방송] 젠슨황 청문회 최대쟁점 될까? 유타이티드피델리티은행 파산과 그 여진 있을까? [즉시분석]",
+      "publishedAt": "2026-11-29T15:15:23+00:00"
     },
     {
       "id": "sbs-explained",

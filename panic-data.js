@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.11.29 21:17 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.11.30 03:22 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
