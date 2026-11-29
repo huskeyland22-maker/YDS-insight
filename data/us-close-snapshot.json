@@ -1,6 +1,6 @@
 {
   "usdkrw": {
-    "value": 1333,
+    "value": 1333.02,
     "change": -0.78
   },
   "dow": {
@@ -36,8 +36,8 @@
     "change": 854000
   },
   "dxy": {
-    "value": 104.01,
-    "change": 0.33
+    "value": 104.04,
+    "change": 0.02
   },
-  "updatedAt": "2026-11-29T18:22:36.232Z"
+  "updatedAt": "2026-11-29T22:33:43.462Z"
 }
