@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.11.29 02:51 KST (자동 업데이트)",
+  "updatedAt": "2026.11.29 12:45 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=07I0OoWEz2A",
-      "thumbUrl": "https://i.ytimg.com/vi/07I0OoWEz2A/hqdefault.jpg",
-      "videoTitle": "OTT가 바꿔버린 한국 방송, 우리가 알던 배우들이 사라진 이유 | 경읽남과 토론합시다 | 3자토론 조성하x송일곤x김광석 [2편]",
-      "publishedAt": "2026-11-28T09:05:01+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=aRipr4ixGic",
+      "thumbUrl": "https://i.ytimg.com/vi/aRipr4ixGic/hqdefault.jpg",
+      "videoTitle": "[속보] 미국 은행 연쇄파산(뱅크데믹) 현실화 할까? 유나이티드피델리티은행 파산과 파장은? [즉시분석]",
+      "publishedAt": "2026-11-29T02:13:25+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=GA3dLrQXMJU",
-      "thumbUrl": "https://i.ytimg.com/vi/GA3dLrQXMJU/hqdefault.jpg",
-      "videoTitle": "열흘 뒤면 금리 인상...2018년 12월 재현될까 | 월가백브리핑",
-      "publishedAt": "2026-11-28T11:00:02+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=CQNXJx7L5BU",
+      "thumbUrl": "https://i.ytimg.com/vi/CQNXJx7L5BU/hqdefault.jpg",
+      "videoTitle": "월가의 낙관론이 말도 안되는 이유 | 월가백브리핑",
+      "publishedAt": "2026-11-29T03:00:12+00:00"
     },
     {
       "id": "moneyinside",
