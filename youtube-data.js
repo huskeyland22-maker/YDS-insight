@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.11.29 12:45 KST (자동 업데이트)",
+  "updatedAt": "2026.11.29 21:17 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=aRipr4ixGic",
-      "thumbUrl": "https://i.ytimg.com/vi/aRipr4ixGic/hqdefault.jpg",
-      "videoTitle": "[속보] 미국 은행 연쇄파산(뱅크데믹) 현실화 할까? 유나이티드피델리티은행 파산과 파장은? [즉시분석]",
-      "publishedAt": "2026-11-29T02:13:25+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=IWAjwS89Zu8",
+      "thumbUrl": "https://i.ytimg.com/vi/IWAjwS89Zu8/hqdefault.jpg",
+      "videoTitle": "김광석 - 겨울꽃 \"위로도 되지 안는 위로라도\" (공연2027, 뮤직비디오, 공연2026) [경제읽어주는남자(김광석TV)]",
+      "publishedAt": "2026-11-29T09:38:03+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=CQNXJx7L5BU",
-      "thumbUrl": "https://i.ytimg.com/vi/CQNXJx7L5BU/hqdefault.jpg",
-      "videoTitle": "월가의 낙관론이 말도 안되는 이유 | 월가백브리핑",
-      "publishedAt": "2026-11-29T03:00:12+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=0tmbPd_rOPg",
+      "thumbUrl": "https://i.ytimg.com/vi/0tmbPd_rOPg/hqdefault.jpg",
+      "videoTitle": "강달러 끝이 보인다",
+      "publishedAt": "2026-11-29T12:00:33+00:00"
     },
     {
       "id": "moneyinside",
