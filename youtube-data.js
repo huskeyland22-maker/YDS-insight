@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.11.30 03:22 KST (자동 업데이트)",
+  "updatedAt": "2026.11.30 13:15 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=y6SrXYJt5Ik",
-      "thumbUrl": "https://i.ytimg.com/vi/y6SrXYJt5Ik/hqdefault.jpg",
-      "videoTitle": "[🔴생방송] 젠슨황 청문회 최대쟁점 될까? 유타이티드피델리티은행 파산과 그 여진 있을까? [즉시분석]",
-      "publishedAt": "2026-11-29T15:15:23+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=uNYKKbU1kN4",
+      "thumbUrl": "https://i.ytimg.com/vi/uNYKKbU1kN4/hqdefault.jpg",
+      "videoTitle": "비트코인 끝없는 하락…ETF 자금 이탈이 진짜 이유가 아니다 | 경읽남과 토론합시다 | 김세희 연구원 [1편]",
+      "publishedAt": "2026-11-30T03:05:03+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=0tmbPd_rOPg",
-      "thumbUrl": "https://i.ytimg.com/vi/0tmbPd_rOPg/hqdefault.jpg",
-      "videoTitle": "강달러 끝이 보인다",
-      "publishedAt": "2026-11-29T12:00:33+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=MvwuqXhhCEw",
+      "thumbUrl": "https://i.ytimg.com/vi/MvwuqXhhCEw/hqdefault.jpg",
+      "videoTitle": "트럼프 정부의 황당한 남탓 \"왜 생산을 많이 해서 우리가 소비하게 만드나\"ㅣ이상은의 워싱턴나우",
+      "publishedAt": "2026-11-30T03:40:09+00:00"
     },
     {
       "id": "moneyinside",
