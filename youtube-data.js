@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.01 20:53 KST (자동 업데이트)",
+  "updatedAt": "2026.12.02 06:42 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=YaLTSaqm2bI",
-      "thumbUrl": "https://i.ytimg.com/vi/YaLTSaqm2bI/hqdefault.jpg",
-      "videoTitle": "비트코인의 진짜 가치는 따로 있다…월가가 주목하는 미래 | 김세희 연구원 [3편]",
-      "publishedAt": "2026-12-01T09:05:32+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=spSggTCeyZI",
+      "thumbUrl": "https://i.ytimg.com/vi/spSggTCeyZI/hqdefault.jpg",
+      "videoTitle": "아직도 AI에게 질문만 하십니까? 2027년 완전히 달라지는 AI 시대| 경읽남과 토론합시다 | 김덕진 소장 [1편]",
+      "publishedAt": "2026-12-01T21:05:29+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=qfncnFm68UY",
-      "thumbUrl": "https://i.ytimg.com/vi/qfncnFm68UY/hqdefault.jpg",
-      "videoTitle": "[박신영의 클로징벨 요것만-12월1일] 앤트로픽 15% 상승...기술주 반등 주도",
-      "publishedAt": "2026-11-30T21:49:42+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=fJdltiz4R_4",
+      "thumbUrl": "https://i.ytimg.com/vi/fJdltiz4R_4/hqdefault.jpg",
+      "videoTitle": "[박신영의 클로징벨 요것만-12월2일] AI주 일제히 급등...\"변동성은 지속될 것\"",
+      "publishedAt": "2026-12-01T21:10:36+00:00"
     },
     {
       "id": "moneyinside",
