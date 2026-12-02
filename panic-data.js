@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.12.02 06:42 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.02 16:21 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -22,7 +22,7 @@ window.PANIC_DATA = {
       "id": "fng",
       "label": "CNN F&G",
       "value": "35",
-      "delta": "📈 +6",
+      "delta": "➡️ 0",
       "status": "🟢 중립",
       "tone": "stable",
       "weekTrend": "상승",
@@ -45,16 +45,16 @@ window.PANIC_DATA = {
     {
       "id": "skew",
       "label": "SKEW Index",
-      "value": "148.46",
-      "delta": "📈 +2.56",
+      "value": "152.58",
+      "delta": "📈 +4.12",
       "status": "🔴 위험",
       "tone": "alert",
       "weekTrend": "상승",
       "actionGuide": "헤지점검",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
       "source": "yahoo",
-      "previousClose": 145.9,
-      "change": 2.56
+      "previousClose": 148.46,
+      "change": 4.12
     },
     {
       "id": "putcall",
@@ -111,16 +111,16 @@ window.PANIC_DATA = {
     {
       "id": "vxn",
       "label": "VXN Index",
-      "value": "30.46",
-      "delta": "📉 -2.88",
+      "value": "27.26",
+      "delta": "📉 -3.20",
       "status": "🟡 주의",
       "tone": "watch",
       "weekTrend": "하락",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vxn/",
       "source": "yahoo",
-      "previousClose": 33.34,
-      "change": -2.88
+      "previousClose": 30.46,
+      "change": -3.2
     }
   ],
   "asOfDateET": "2026-12-01"
