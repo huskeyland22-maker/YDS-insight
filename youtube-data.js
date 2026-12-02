@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.02 16:22 KST (자동 업데이트)",
+  "updatedAt": "2026.12.03 03:14 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=nv0BvjW3dqg",
-      "thumbUrl": "https://i.ytimg.com/vi/nv0BvjW3dqg/hqdefault.jpg",
-      "videoTitle": "애도를 표합니다. Rest In Peace. '오마하의 현인' 워런 버핏 96세로 사망",
-      "publishedAt": "2026-12-02T00:44:03+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=KNCbK7FYs50",
+      "thumbUrl": "https://i.ytimg.com/vi/KNCbK7FYs50/hqdefault.jpg",
+      "videoTitle": "AI가 불러온 '조용한 구조조정'…2027년 살아남는 직장인의 조건 | 경읽남과 토론합시다 | 김덕진 소장 [2편]",
+      "publishedAt": "2026-12-02T09:05:09+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=fxQXeluelzY",
-      "thumbUrl": "https://i.ytimg.com/vi/fxQXeluelzY/hqdefault.jpg",
-      "videoTitle": "워런 버핏 별세, 전설의 첫 투자",
-      "publishedAt": "2026-12-02T03:15:34+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=yfVQUg1jTJc",
+      "thumbUrl": "https://i.ytimg.com/vi/yfVQUg1jTJc/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월2일] 젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상",
+      "publishedAt": "2026-12-02T14:50:26+00:00"
     },
     {
       "id": "moneyinside",

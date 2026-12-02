@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.02 22:39 KST (자동 업데이트)",
+  "updatedAt": "2026.12.03 03:14 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+5.69%",
       "p1m": "-40.73%",
       "mdd": "-84.82%",
-      "updatedAt": "2026.12.02"
+      "updatedAt": "2026.12.03"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+8.21%",
       "p1m": "-14.32%",
       "mdd": "-39.09%",
-      "updatedAt": "2026.12.02"
+      "updatedAt": "2026.12.03"
     },
     {
       "symbol": "SSO",
@@ -23,17 +23,17 @@ window.OVERSEAS_DATA = {
       "p1w": "+4.55%",
       "p1m": "-5.53%",
       "mdd": "-11.85%",
-      "updatedAt": "2026.12.02"
+      "updatedAt": "2026.12.03"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.02 22:39 KST (자동 업데이트)",
+    "updatedAt": "2026.12.03 03:14 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.15",
-        "delta": "+0.96%",
+        "value": "USDJPY 160.87",
+        "delta": "+0.79%",
         "tone": "down"
       },
       {
@@ -60,20 +60,16 @@ window.OVERSEAS_DATA = {
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 19.26 / HY 3.60%",
-        "delta": "VIX -2.70% · HY -0.08%",
-        "tone": "flat"
+        "value": "VIX 19.26 / HY 3.51%",
+        "delta": "VIX -2.70% · HY -0.09%",
+        "tone": "up"
       }
     ],
     "regime": {
-      "score": 66,
+      "score": 74,
       "state": "Risk-on",
       "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
-        {
-          "d": "2026.11.26",
-          "s": 42
-        },
         {
           "d": "2026.11.27",
           "s": 42
@@ -97,6 +93,10 @@ window.OVERSEAS_DATA = {
         {
           "d": "2026.12.02",
           "s": 66
+        },
+        {
+          "d": "2026.12.03",
+          "s": 74
         }
       ]
     }
@@ -141,7 +141,7 @@ window.OVERSEAS_DATA = {
       }
     ],
     "weeklySummary": [
-      "국면: Risk-on (66/100) · 성장/섹터 ETF는 눌림 분할 접근",
+      "국면: Risk-on (74/100) · 성장/섹터 ETF는 눌림 분할 접근",
       "강세 섹터: 금융(XLF) +2.14% / +0.58%",
       "약세 섹터: 에너지(XLE) +5.38% / -9.90%"
     ]
