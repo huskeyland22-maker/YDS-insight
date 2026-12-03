@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.12.03 21:07 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.04 07:07 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -7,22 +7,22 @@ window.PANIC_DATA = {
     {
       "id": "vix",
       "label": "VIX Index",
-      "value": "18.38",
-      "delta": "📉 -0.88",
+      "value": "18.46",
+      "delta": "📈 +0.08",
       "status": "🟢 안정",
       "tone": "stable",
       "weekTrend": "하락",
       "actionGuide": "관망",
       "trendUrl": "https://www.macrotrends.net/2603/vix-volatility-index-historical-chart",
       "source": "yahoo",
-      "previousClose": 19.26,
-      "change": -0.88
+      "previousClose": 18.38,
+      "change": 0.08
     },
     {
       "id": "fng",
       "label": "CNN F&G",
-      "value": "37",
-      "delta": "📈 +4",
+      "value": "47",
+      "delta": "📈 +15",
       "status": "🟢 중립",
       "tone": "stable",
       "weekTrend": "상승",
@@ -71,16 +71,16 @@ window.PANIC_DATA = {
     {
       "id": "hy",
       "label": "HY 금리 스프레드",
-      "value": "3.51%",
-      "delta": "📉 -0.09%",
+      "value": "3.48%",
+      "delta": "📉 -0.03%",
       "status": "🟢 안정",
       "tone": "stable",
       "weekTrend": "하락",
       "actionGuide": "관망",
       "trendUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "source": "fred",
-      "previousClose": 3.6,
-      "change": -0.09
+      "previousClose": 3.51,
+      "change": -0.03
     },
     {
       "id": "gsbb",
@@ -97,16 +97,16 @@ window.PANIC_DATA = {
     {
       "id": "move",
       "label": "MOVE Index",
-      "value": "89.43",
-      "delta": "📉 -1.12",
+      "value": "92.72",
+      "delta": "📈 +3.29",
       "status": "🟢 안정",
       "tone": "stable",
       "weekTrend": "하락",
       "actionGuide": "관망",
       "trendUrl": "https://fred.stlouisfed.org/series/MOVE",
       "source": "yahoo",
-      "previousClose": 90.55,
-      "change": -1.12
+      "previousClose": 89.43,
+      "change": 3.29
     },
     {
       "id": "vxn",
@@ -123,5 +123,5 @@ window.PANIC_DATA = {
       "change": -0.8
     }
   ],
-  "asOfDateET": "2026-12-02"
+  "asOfDateET": "2026-12-03"
 };

@@ -1,19 +1,19 @@
 {
   "usdkrw": {
-    "value": 1319.43,
-    "change": -0.61
+    "value": 1317.79,
+    "change": -0.73
   },
   "dow": {
-    "value": 51257.32,
-    "change": 0.63
+    "value": 51156.87,
+    "change": -0.2
   },
   "sp500": {
-    "value": 7401.26,
-    "change": -0.04
+    "value": 7405.98,
+    "change": 0.06
   },
   "nasdaq": {
-    "value": 27367.56,
-    "change": -0.57
+    "value": 27610.99,
+    "change": 0.89
   },
   "wti": {
     "value": 104.96,
@@ -24,8 +24,8 @@
     "change": -0.5
   },
   "vix": {
-    "value": 18.38,
-    "change": -0.88
+    "value": 18.46,
+    "change": 0.08
   },
   "us10y": {
     "value": 4.388,
@@ -36,8 +36,8 @@
     "change": 854000
   },
   "dxy": {
-    "value": 104.84,
-    "change": 0.11
+    "value": 105.05,
+    "change": 0.2
   },
-  "updatedAt": "2026-12-03T17:56:23.823Z"
+  "updatedAt": "2026-12-03T22:07:21.683Z"
 }

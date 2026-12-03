@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.03 21:07 KST (자동 업데이트)",
+  "updatedAt": "2026.12.04 07:07 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=wRw-ekwUIoM",
-      "thumbUrl": "https://i.ytimg.com/vi/wRw-ekwUIoM/hqdefault.jpg",
-      "videoTitle": "강남은 이미 꺾였다…2027년 서울 아파트가 위험한 이유| 경읽남과 토론합시다 | 김경민 교수 [1편]",
-      "publishedAt": "2026-12-03T09:05:08+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=a_ES67NVzNQ",
+      "thumbUrl": "https://i.ytimg.com/vi/a_ES67NVzNQ/hqdefault.jpg",
+      "videoTitle": "집값 잡겠다더니 전월세가 폭등했다? 지금 부동산 정책이 놓치고 있는 것 | 경읽남과 토론합시다 | 김경민 교수 [2편]",
+      "publishedAt": "2026-12-03T21:05:37+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=lCepM4E-VLY",
-      "thumbUrl": "https://i.ytimg.com/vi/lCepM4E-VLY/hqdefault.jpg",
-      "videoTitle": "테슬라가 보여준 오버스펙의 경제학ㅣ김인엽의 실리콘밸리나우",
-      "publishedAt": "2026-12-03T09:00:11+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=XdKH0i3JaOA",
+      "thumbUrl": "https://i.ytimg.com/vi/XdKH0i3JaOA/hqdefault.jpg",
+      "videoTitle": "[박신영의 클로징벨 요것만-12월4일] 비트코인 급락에 흔들린 뉴욕증시...반도체·사이버보안주 선방",
+      "publishedAt": "2026-12-03T21:49:26+00:00"
     },
     {
       "id": "moneyinside",
