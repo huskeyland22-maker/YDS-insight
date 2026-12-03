@@ -1,16 +1,16 @@
 window.TICKER_DATA = {
-  "updatedAt": "2026.12.03 21:07 KST (자동 업데이트)",
+  "updatedAt": "2026.12.04 02:56 KST (자동 업데이트)",
   "items": [
     {
       "label": "KOSPI",
-      "value": "5,518.27",
-      "delta": "+3.17%",
+      "value": "5,348.86",
+      "delta": "+1.22%",
       "direction": "up"
     },
     {
       "label": "KOSDAQ",
-      "value": "756.13",
-      "delta": "+3.27%",
+      "value": "732.20",
+      "delta": "+0.07%",
       "direction": "up"
     },
     {
@@ -39,8 +39,8 @@ window.TICKER_DATA = {
     },
     {
       "label": "USD/KRW",
-      "value": "1,321.59",
-      "delta": "-0.44%",
+      "value": "1,319.43",
+      "delta": "-0.61%",
       "direction": "down"
     },
     {
