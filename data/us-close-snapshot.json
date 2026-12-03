@@ -1,7 +1,7 @@
 {
   "usdkrw": {
-    "value": 1318.77,
-    "change": -0.66
+    "value": 1321.59,
+    "change": -0.44
   },
   "dow": {
     "value": 51257.32,
@@ -12,7 +12,7 @@
     "change": -0.04
   },
   "nasdaq": {
-    "value": 27367.55,
+    "value": 27367.56,
     "change": -0.57
   },
   "wti": {
@@ -36,8 +36,8 @@
     "change": 854000
   },
   "dxy": {
-    "value": 104.95,
-    "change": 0.1
+    "value": 104.84,
+    "change": 0.11
   },
-  "updatedAt": "2026-12-03T02:49:04.202Z"
+  "updatedAt": "2026-12-03T12:07:38.539Z"
 }
