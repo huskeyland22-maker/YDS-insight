@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.04 13:38 KST (자동 업데이트)",
+  "updatedAt": "2026.12.04 20:32 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=a_ES67NVzNQ",
-      "thumbUrl": "https://i.ytimg.com/vi/a_ES67NVzNQ/hqdefault.jpg",
-      "videoTitle": "집값 잡겠다더니 전월세가 폭등했다? 지금 부동산 정책이 놓치고 있는 것 | 경읽남과 토론합시다 | 김경민 교수 [2편]",
-      "publishedAt": "2026-12-03T21:05:37+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=VNr9sUcHKKI",
+      "thumbUrl": "https://i.ytimg.com/vi/VNr9sUcHKKI/hqdefault.jpg",
+      "videoTitle": "주택담보대출 금리 7% 가능성까지…2027년 집값 어떻게 될까? | 경읽남과 토론합시다 | 김경민 교수 [3편]",
+      "publishedAt": "2026-12-04T09:05:32+00:00"
     },
     {
       "id": "sbs-explained",
