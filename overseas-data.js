@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.04 20:32 KST (자동 업데이트)",
+  "updatedAt": "2026.12.05 03:31 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+48.72%",
       "p1m": "-34.87%",
       "mdd": "-84.17%",
-      "updatedAt": "2026.12.04"
+      "updatedAt": "2026.12.05"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+18.53%",
       "p1m": "-11.36%",
       "mdd": "-38.47%",
-      "updatedAt": "2026.12.04"
+      "updatedAt": "2026.12.05"
     },
     {
       "symbol": "SSO",
@@ -23,17 +23,17 @@ window.OVERSEAS_DATA = {
       "p1w": "+6.15%",
       "p1m": "-5.26%",
       "mdd": "-11.91%",
-      "updatedAt": "2026.12.04"
+      "updatedAt": "2026.12.05"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.04 20:32 KST (자동 업데이트)",
+    "updatedAt": "2026.12.05 03:31 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.10",
-        "delta": "+0.33%",
+        "value": "USDJPY 160.66",
+        "delta": "+0.05%",
         "tone": "up"
       },
       {
@@ -61,7 +61,7 @@ window.OVERSEAS_DATA = {
         "id": "vix_hy",
         "label": "리스크 선호",
         "value": "VIX 18.46 / HY 3.48%",
-        "delta": "VIX +0.08% · HY -0.03%",
+        "delta": "VIX +0.08% · HY 0.00%",
         "tone": "up"
       }
     ],
@@ -70,10 +70,6 @@ window.OVERSEAS_DATA = {
       "state": "Risk-on",
       "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
-        {
-          "d": "2026.11.28",
-          "s": 74
-        },
         {
           "d": "2026.11.29",
           "s": 74
@@ -96,6 +92,10 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.04",
+          "s": 74
+        },
+        {
+          "d": "2026.12.05",
           "s": 74
         }
       ]
