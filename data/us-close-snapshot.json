@@ -1,10 +1,10 @@
 {
   "usdkrw": {
-    "value": 1317.79,
-    "change": -0.73
+    "value": 1316.78,
+    "change": -0.66
   },
   "dow": {
-    "value": 51156.87,
+    "value": 51156.9,
     "change": -0.2
   },
   "sp500": {
@@ -36,8 +36,8 @@
     "change": 854000
   },
   "dxy": {
-    "value": 105.05,
-    "change": 0.2
+    "value": 105.11,
+    "change": 0.06
   },
-  "updatedAt": "2026-12-03T22:07:21.683Z"
+  "updatedAt": "2026-12-04T04:38:45.891Z"
 }

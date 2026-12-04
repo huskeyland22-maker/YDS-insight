@@ -1,12 +1,12 @@
 [
   {
     "symbol": "USDKRW",
-    "price": 1317.79,
-    "change": -0.73
+    "price": 1316.78,
+    "change": -0.66
   },
   {
     "symbol": "DOW",
-    "price": 51156.87,
+    "price": 51156.9,
     "change": -0.2
   },
   {
@@ -21,8 +21,8 @@
   },
   {
     "symbol": "DXY",
-    "price": 105.05,
-    "change": 0.2
+    "price": 105.11,
+    "change": 0.06
   },
   {
     "symbol": "US10Y",
