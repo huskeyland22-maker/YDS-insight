@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.05 21:21 KST (자동 업데이트)",
+  "updatedAt": "2026.12.06 01:53 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+4.46%",
       "p1m": "-42.71%",
       "mdd": "-87.30%",
-      "updatedAt": "2026.12.05"
+      "updatedAt": "2026.12.06"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+1.11%",
       "p1m": "-20.65%",
       "mdd": "-43.37%",
-      "updatedAt": "2026.12.05"
+      "updatedAt": "2026.12.06"
     },
     {
       "symbol": "SSO",
@@ -23,11 +23,11 @@ window.OVERSEAS_DATA = {
       "p1w": "-0.29%",
       "p1m": "-10.99%",
       "mdd": "-14.55%",
-      "updatedAt": "2026.12.05"
+      "updatedAt": "2026.12.06"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.05 21:21 KST (자동 업데이트)",
+    "updatedAt": "2026.12.06 01:53 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
@@ -71,10 +71,6 @@ window.OVERSEAS_DATA = {
       "action": "중립 비중 유지, 이벤트 확인 후 대응",
       "history": [
         {
-          "d": "2026.11.29",
-          "s": 74
-        },
-        {
           "d": "2026.11.30",
           "s": 74
         },
@@ -96,6 +92,10 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.05",
+          "s": 50
+        },
+        {
+          "d": "2026.12.06",
           "s": 50
         }
       ]
