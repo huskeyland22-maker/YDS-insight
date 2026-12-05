@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.05 21:21 KST (자동 업데이트)",
+  "updatedAt": "2026.12.06 03:30 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
