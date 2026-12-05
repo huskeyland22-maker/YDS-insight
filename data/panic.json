@@ -1,7 +1,7 @@
 {
   "vix": {
-    "now": 18.46,
-    "prev": 18.38
+    "now": 21.67,
+    "prev": 18.46
   },
   "putCall": {
     "now": 0.5,
@@ -20,14 +20,14 @@
     "prev": 3.48
   },
   "liquidity": {
-    "now": -2.06,
-    "prev": -1.99
+    "now": -2.01,
+    "prev": -2.06
   },
-  "dollar": 105.04,
+  "dollar": 104.9,
   "yieldCurve": null,
   "rate": {
-    "now": 0.51,
-    "prev": 0.51
+    "now": 0.5,
+    "prev": 0.5
   },
-  "updatedAt": "2026-12-05 05:30 KST · success"
+  "updatedAt": "2026-12-05 13:23 KST · success"
 }
