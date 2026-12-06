@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.06 21:18 KST (자동 업데이트)",
+  "updatedAt": "2026.12.07 03:21 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=4BcBv2nozoE",
-      "thumbUrl": "https://i.ytimg.com/vi/4BcBv2nozoE/hqdefault.jpg",
-      "videoTitle": "[풀버전] OTT가 바꿔버린 한국 방송, 우리가 알던 배우들이 사라진 이유 | 경읽남과 토론합시다 | 3자토론 조성하x송일곤x김광석",
-      "publishedAt": "2026-12-06T08:11:24+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=SgvMuGwBXMg",
+      "thumbUrl": "https://i.ytimg.com/vi/SgvMuGwBXMg/hqdefault.jpg",
+      "videoTitle": "[🔴생방송] 3대 쇼크(비트코인-오픈AI-젠슨황), 한국 증시에 충격 가져올까? [즉시분석]",
+      "publishedAt": "2026-12-06T15:37:39+00:00"
     },
     {
       "id": "sbs-explained",
