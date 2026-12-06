@@ -1,4 +1,4 @@
-﻿﻿window.SITE_VERSION = "20261206-1218";
+﻿﻿window.SITE_VERSION = "20261206-1300";
 
 (function () {
   function isExternalHref(url) {
