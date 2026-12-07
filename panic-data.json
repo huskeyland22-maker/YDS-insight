@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.07 22:56 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.08 08:26 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -7,25 +7,25 @@
     {
       "id": "vix",
       "label": "VIX Index",
-      "value": "21.67",
-      "delta": "📈 +3.21",
+      "value": "23.26",
+      "delta": "📈 +1.59",
       "status": "🟡 주의",
       "tone": "watch",
-      "weekTrend": "하락",
+      "weekTrend": "상승",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.macrotrends.net/2603/vix-volatility-index-historical-chart",
       "source": "yahoo",
-      "previousClose": 18.46,
-      "change": 3.21
+      "previousClose": 21.67,
+      "change": 1.59
     },
     {
       "id": "fng",
       "label": "CNN F&G",
-      "value": "39",
-      "delta": "➡️ 0",
+      "value": "32",
+      "delta": "📉 -8",
       "status": "🟢 중립",
       "tone": "stable",
-      "weekTrend": "상승",
+      "weekTrend": "보합",
       "actionGuide": "관망",
       "trendUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "source": "cnn"
@@ -45,16 +45,16 @@
     {
       "id": "skew",
       "label": "SKEW Index",
-      "value": "152.23",
-      "delta": "📉 -2.84",
+      "value": "146.93",
+      "delta": "📉 -5.30",
       "status": "🔴 위험",
       "tone": "alert",
-      "weekTrend": "상승",
+      "weekTrend": "하락",
       "actionGuide": "헤지점검",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
       "source": "yahoo",
-      "previousClose": 155.07,
-      "change": -2.84
+      "previousClose": 152.23,
+      "change": -5.3
     },
     {
       "id": "putcall",
@@ -71,8 +71,8 @@
     {
       "id": "hy",
       "label": "HY 금리 스프레드",
-      "value": "3.48%",
-      "delta": "➡️ 0%",
+      "value": "3.55%",
+      "delta": "📈 +0.07%",
       "status": "🟢 안정",
       "tone": "stable",
       "weekTrend": "하락",
@@ -80,7 +80,7 @@
       "trendUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "source": "fred",
       "previousClose": 3.48,
-      "change": 0
+      "change": 0.07
     },
     {
       "id": "gsbb",
@@ -97,16 +97,16 @@
     {
       "id": "move",
       "label": "MOVE Index",
-      "value": "90.43",
-      "delta": "📉 -2.29",
+      "value": "94.25",
+      "delta": "📈 +3.82",
       "status": "🟢 안정",
       "tone": "stable",
-      "weekTrend": "하락",
+      "weekTrend": "보합",
       "actionGuide": "관망",
       "trendUrl": "https://fred.stlouisfed.org/series/MOVE",
       "source": "yahoo",
-      "previousClose": 92.72,
-      "change": -2.29
+      "previousClose": 90.43,
+      "change": 3.82
     },
     {
       "id": "vxn",
@@ -123,5 +123,5 @@
       "change": 3.87
     }
   ],
-  "asOfDateET": "2026-12-04"
+  "asOfDateET": "2026-12-07"
 }

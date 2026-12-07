@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.07 22:56 KST (자동 업데이트)",
+  "updatedAt": "2026.12.08 08:26 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=xSFDl9aJd0U",
-      "thumbUrl": "https://i.ytimg.com/vi/xSFDl9aJd0U/hqdefault.jpg",
-      "videoTitle": "AI발 금융위기 '정말' 오는가? OECD가 12월 경제전망에서 경고한 '위태로운 성장' [경읽남 274화]",
-      "publishedAt": "2026-12-07T09:05:26+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=2hu6gTYlhhA",
+      "thumbUrl": "https://i.ytimg.com/vi/2hu6gTYlhhA/hqdefault.jpg",
+      "videoTitle": "하루에 6천억 원씩 불어나는 돈, 월급만으로 따라잡을 수 있을까? | 경읽남과 토론합시다 | 손진석 기자 [1편]",
+      "publishedAt": "2026-12-07T21:05:16+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=8lA_9-ZhI4A",
-      "thumbUrl": "https://i.ytimg.com/vi/8lA_9-ZhI4A/hqdefault.jpg",
-      "videoTitle": "[플러스 라이브]  테슬라·스페이스X 합병 협상 결렬…머스크의 제국 통합 무산",
-      "publishedAt": "2026-12-07T12:36:52+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=oepLbCy3gpE",
+      "thumbUrl": "https://i.ytimg.com/vi/oepLbCy3gpE/hqdefault.jpg",
+      "videoTitle": "[김현석의 월나우-12월8일] 엔비디아 중국과 비밀 합의? | 마이크론 등급 하향...그런데 \"반도체 강세\" 돌아선 MS",
+      "publishedAt": "2026-12-07T22:56:35+00:00"
     },
     {
       "id": "moneyinside",
