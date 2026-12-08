@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.08 23:44 KST (자동 업데이트)",
+  "updatedAt": "2026.12.09 06:38 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=byaWKkrDgnQ",
-      "thumbUrl": "https://i.ytimg.com/vi/byaWKkrDgnQ/hqdefault.jpg",
-      "videoTitle": "의사조차 월급만으로 부자가 될 수 없다? '자산 계급의 시대' | 경읽남과 토론합시다 | 손진석 기자 [2편]",
-      "publishedAt": "2026-12-08T09:05:34+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=LGojTBsteTM",
+      "thumbUrl": "https://i.ytimg.com/vi/LGojTBsteTM/hqdefault.jpg",
+      "videoTitle": "젠슨 황 사태는 끝나지 않았다…그런데 반도체 시장의 진짜 위험은 따로 있다 | 경읽남과 토론합시다 | 3자토론 유응준x노근창x김광석 [1편]",
+      "publishedAt": "2026-12-08T21:05:00+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=0UOXe-dTrbk",
-      "thumbUrl": "https://i.ytimg.com/vi/0UOXe-dTrbk/hqdefault.jpg",
-      "videoTitle": "[박신영의 개장전 요것만-12월8일] 美 야간 거래 장악한 아시아...엔비디아 분기보고서 또 연기?",
-      "publishedAt": "2026-12-08T13:47:27+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=zLpPF6SwFhs",
+      "thumbUrl": "https://i.ytimg.com/vi/zLpPF6SwFhs/hqdefault.jpg",
+      "videoTitle": "[박신영의 클로징벨 요것만-12월9일] \"AI 공격 방어가 새로운 투자 테마\"...사이버보안주, 상승 주도",
+      "publishedAt": "2026-12-08T20:59:42+00:00"
     },
     {
       "id": "moneyinside",
