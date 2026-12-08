@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.08 08:26 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.08 17:13 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -22,7 +22,7 @@
       "id": "fng",
       "label": "CNN F&G",
       "value": "32",
-      "delta": "📉 -8",
+      "delta": "➡️ 0",
       "status": "🟢 중립",
       "tone": "stable",
       "weekTrend": "보합",
@@ -111,16 +111,16 @@
     {
       "id": "vxn",
       "label": "VXN Index",
-      "value": "30.33",
-      "delta": "📈 +3.87",
+      "value": "32.44",
+      "delta": "📈 +2.11",
       "status": "🟡 주의",
       "tone": "watch",
-      "weekTrend": "하락",
+      "weekTrend": "상승",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vxn/",
       "source": "yahoo",
-      "previousClose": 26.46,
-      "change": 3.87
+      "previousClose": 30.33,
+      "change": 2.11
     }
   ],
   "asOfDateET": "2026-12-07"

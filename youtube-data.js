@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.08 08:26 KST (자동 업데이트)",
+  "updatedAt": "2026.12.08 17:13 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=oepLbCy3gpE",
-      "thumbUrl": "https://i.ytimg.com/vi/oepLbCy3gpE/hqdefault.jpg",
-      "videoTitle": "[김현석의 월나우-12월8일] 엔비디아 중국과 비밀 합의? | 마이크론 등급 하향...그런데 \"반도체 강세\" 돌아선 MS",
-      "publishedAt": "2026-12-07T22:56:35+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=tgBOWwsDos4",
+      "thumbUrl": "https://i.ytimg.com/vi/tgBOWwsDos4/hqdefault.jpg",
+      "videoTitle": "[박신영의 클로징벨 요것만-12월8일] 젠슨황 대신 러트닉이 희생하나 | 테슬라 ·스페이스X 내년 합병 추진?",
+      "publishedAt": "2026-12-07T21:50:59+00:00"
     },
     {
       "id": "moneyinside",
