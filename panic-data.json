@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.09 06:38 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.09 16:41 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -22,10 +22,10 @@
       "id": "fng",
       "label": "CNN F&G",
       "value": "31",
-      "delta": "📉 -1",
+      "delta": "➡️ 0",
       "status": "🟢 중립",
       "tone": "stable",
-      "weekTrend": "보합",
+      "weekTrend": "하락",
       "actionGuide": "관망",
       "trendUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "source": "cnn"
@@ -45,16 +45,16 @@
     {
       "id": "skew",
       "label": "SKEW Index",
-      "value": "146.93",
-      "delta": "📉 -5.30",
+      "value": "145.27",
+      "delta": "📉 -1.66",
       "status": "🔴 위험",
       "tone": "alert",
       "weekTrend": "하락",
       "actionGuide": "헤지점검",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
       "source": "yahoo",
-      "previousClose": 152.23,
-      "change": -5.3
+      "previousClose": 146.93,
+      "change": -1.66
     },
     {
       "id": "putcall",
@@ -111,16 +111,16 @@
     {
       "id": "vxn",
       "label": "VXN Index",
-      "value": "32.44",
-      "delta": "📈 +2.11",
+      "value": "30.50",
+      "delta": "📉 -1.94",
       "status": "🟡 주의",
       "tone": "watch",
       "weekTrend": "상승",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vxn/",
       "source": "yahoo",
-      "previousClose": 30.33,
-      "change": 2.11
+      "previousClose": 32.44,
+      "change": -1.94
     }
   ],
   "asOfDateET": "2026-12-08"
