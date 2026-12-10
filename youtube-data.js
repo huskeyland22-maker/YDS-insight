@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.10 20:17 KST (자동 업데이트)",
+  "updatedAt": "2026.12.11 03:39 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=UsQsw0ghgUA",
-      "thumbUrl": "https://i.ytimg.com/vi/UsQsw0ghgUA/hqdefault.jpg",
-      "videoTitle": "AI 버블 붕괴가 아니다…지금 반도체 시장에서 벌어지고 있는 진짜 변화 | 경읽남과 토론합시다 | 3자토론 유응준x노근창x김광석 [3편]",
-      "publishedAt": "2026-12-10T09:05:13+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=0dhfYp27G3Y",
+      "thumbUrl": "https://i.ytimg.com/vi/0dhfYp27G3Y/hqdefault.jpg",
+      "videoTitle": "[🔴생방송] 미국 CPI 물가 심층분석 : '인플레 쇼크' 오는가? [즉시분석]",
+      "publishedAt": "2026-12-10T14:12:05+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=K_7SVKhIfdQ",
-      "thumbUrl": "https://i.ytimg.com/vi/K_7SVKhIfdQ/hqdefault.jpg",
-      "videoTitle": "에이전트 시대에도 AWS는 살아남을 수 있을까ㅣ김인엽의 실리콘밸리나우",
-      "publishedAt": "2026-12-10T09:00:38+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=AgcKoGkh1z4",
+      "thumbUrl": "https://i.ytimg.com/vi/AgcKoGkh1z4/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월10일] 금리와 네오클라우드에 증시 급락...브로드컴에 기대 거는 월가",
+      "publishedAt": "2026-12-10T14:56:10+00:00"
     },
     {
       "id": "moneyinside",

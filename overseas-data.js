@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.10 20:17 KST (자동 업데이트)",
+  "updatedAt": "2026.12.11 03:39 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "-14.37%",
       "p1m": "-35.85%",
       "mdd": "-88.01%",
-      "updatedAt": "2026.12.10"
+      "updatedAt": "2026.12.11"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "-6.03%",
       "p1m": "-14.69%",
       "mdd": "-43.68%",
-      "updatedAt": "2026.12.10"
+      "updatedAt": "2026.12.11"
     },
     {
       "symbol": "SSO",
@@ -23,17 +23,17 @@ window.OVERSEAS_DATA = {
       "p1w": "-3.99%",
       "p1m": "-8.27%",
       "mdd": "-15.44%",
-      "updatedAt": "2026.12.10"
+      "updatedAt": "2026.12.11"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.10 20:17 KST (자동 업데이트)",
+    "updatedAt": "2026.12.11 03:39 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.16",
-        "delta": "+0.26%",
+        "value": "USDJPY 161.49",
+        "delta": "+0.47%",
         "tone": "up"
       },
       {
@@ -60,8 +60,8 @@ window.OVERSEAS_DATA = {
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 20.73 / HY 3.60%",
-        "delta": "VIX -1.10% · HY -0.03%",
+        "value": "VIX 20.73 / HY 3.65%",
+        "delta": "VIX -1.10% · HY +0.05%",
         "tone": "flat"
       }
     ],
@@ -70,10 +70,6 @@ window.OVERSEAS_DATA = {
       "state": "Neutral",
       "action": "중립 비중 유지, 이벤트 확인 후 대응",
       "history": [
-        {
-          "d": "2026.12.04",
-          "s": 74
-        },
         {
           "d": "2026.12.05",
           "s": 50
@@ -96,6 +92,10 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.10",
+          "s": 50
+        },
+        {
+          "d": "2026.12.11",
           "s": 50
         }
       ]

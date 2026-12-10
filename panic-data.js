@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.12.10 20:17 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.11 03:39 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -21,8 +21,8 @@ window.PANIC_DATA = {
     {
       "id": "fng",
       "label": "CNN F&G",
-      "value": "29",
-      "delta": "➡️ 0",
+      "value": "26",
+      "delta": "📉 -3",
       "status": "🟢 중립",
       "tone": "stable",
       "weekTrend": "하락",
@@ -71,16 +71,16 @@ window.PANIC_DATA = {
     {
       "id": "hy",
       "label": "HY 금리 스프레드",
-      "value": "3.60%",
-      "delta": "📉 -0.03%",
+      "value": "3.65%",
+      "delta": "📈 +0.05%",
       "status": "🟢 안정",
       "tone": "stable",
       "weekTrend": "상승",
       "actionGuide": "관망",
       "trendUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "source": "fred",
-      "previousClose": 3.63,
-      "change": -0.03
+      "previousClose": 3.6,
+      "change": 0.05
     },
     {
       "id": "gsbb",
