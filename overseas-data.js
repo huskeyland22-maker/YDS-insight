@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.11 11:57 KST (자동 업데이트)",
+  "updatedAt": "2026.12.11 19:00 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,21 +27,21 @@ window.OVERSEAS_DATA = {
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.11 11:57 KST (자동 업데이트)",
+    "updatedAt": "2026.12.11 19:00 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.56",
-        "delta": "+0.29%",
+        "value": "USDJPY 161.23",
+        "delta": "+0.08%",
         "tone": "up"
       },
       {
         "id": "dxy",
         "label": "달러 유동성",
-        "value": "Dollar Index 105.61",
-        "delta": "-0.06%",
-        "tone": "up"
+        "value": "Dollar Index 105.67",
+        "delta": "+0.97%",
+        "tone": "down"
       },
       {
         "id": "qqq_tlt",
@@ -66,9 +66,9 @@ window.OVERSEAS_DATA = {
       }
     ],
     "regime": {
-      "score": 42,
-      "state": "Neutral",
-      "action": "중립 비중 유지, 이벤트 확인 후 대응",
+      "score": 26,
+      "state": "Risk-off",
+      "action": "현금/헤지 비중 우선, 레버리지 축소",
       "history": [
         {
           "d": "2026.12.05",
@@ -96,7 +96,7 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.11",
-          "s": 42
+          "s": 26
         }
       ]
     }
@@ -141,7 +141,7 @@ window.OVERSEAS_DATA = {
       }
     ],
     "weeklySummary": [
-      "국면: Neutral (42/100) · 중립 비중 유지, 이벤트 확인 후 대응",
+      "국면: Risk-off (26/100) · 현금/헤지 비중 우선, 레버리지 축소",
       "강세 섹터: 에너지(XLE) -1.66% / -0.68%",
       "약세 섹터: 반도체(SOXX) -12.60% / -12.18%"
     ]
