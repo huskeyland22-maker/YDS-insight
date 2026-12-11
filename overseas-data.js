@@ -1,72 +1,72 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.11 04:21 KST (자동 업데이트)",
+  "updatedAt": "2026.12.11 11:57 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
-      "p1d": "+10.41%",
-      "p1w": "-14.37%",
-      "p1m": "-35.85%",
-      "mdd": "-88.01%",
+      "p1d": "-15.23%",
+      "p1w": "-35.83%",
+      "p1m": "-45.49%",
+      "mdd": "-89.84%",
       "updatedAt": "2026.12.11"
     },
     {
       "symbol": "TQQQ",
-      "p1d": "+1.93%",
-      "p1w": "-6.03%",
-      "p1m": "-14.69%",
-      "mdd": "-43.68%",
+      "p1d": "-9.65%",
+      "p1w": "-17.31%",
+      "p1m": "-21.53%",
+      "mdd": "-49.12%",
       "updatedAt": "2026.12.11"
     },
     {
       "symbol": "SSO",
-      "p1d": "+0.07%",
-      "p1w": "-3.99%",
-      "p1m": "-8.27%",
-      "mdd": "-15.44%",
+      "p1d": "-5.89%",
+      "p1w": "-9.66%",
+      "p1m": "-13.05%",
+      "mdd": "-20.42%",
       "updatedAt": "2026.12.11"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.11 04:21 KST (자동 업데이트)",
+    "updatedAt": "2026.12.11 11:57 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.54",
-        "delta": "+0.50%",
+        "value": "USDJPY 161.56",
+        "delta": "+0.29%",
         "tone": "up"
       },
       {
         "id": "dxy",
         "label": "달러 유동성",
-        "value": "Dollar Index 104.65",
-        "delta": "-0.09%",
+        "value": "Dollar Index 105.61",
+        "delta": "-0.06%",
         "tone": "up"
       },
       {
         "id": "qqq_tlt",
         "label": "기관 프록시",
-        "value": "QQQ/TLT 8.063",
-        "delta": "-0.25%",
+        "value": "QQQ/TLT 7.757",
+        "delta": "-3.80%",
         "tone": "down"
       },
       {
         "id": "hyg_lqd",
         "label": "신용 체력",
-        "value": "HYG/LQD 0.736",
-        "delta": "-0.24%",
+        "value": "HYG/LQD 0.732",
+        "delta": "-0.60%",
         "tone": "down"
       },
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 20.73 / HY 3.65%",
-        "delta": "VIX -1.10% · HY +0.05%",
-        "tone": "flat"
+        "value": "VIX 26.23 / HY 3.65%",
+        "delta": "VIX +5.50% · HY +0.05%",
+        "tone": "down"
       }
     ],
     "regime": {
-      "score": 50,
+      "score": 42,
       "state": "Neutral",
       "action": "중립 비중 유지, 이벤트 확인 후 대응",
       "history": [
@@ -96,7 +96,7 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.11",
-          "s": 50
+          "s": 42
         }
       ]
     }
@@ -107,43 +107,43 @@ window.OVERSEAS_DATA = {
         "id": "energy",
         "label": "에너지",
         "symbol": "XLE",
-        "p1d": "+0.26%",
-        "p1w": "-1.29%",
-        "p1m": "+1.42%",
-        "score": 0.2
+        "p1d": "-1.64%",
+        "p1w": "-1.66%",
+        "p1m": "-0.68%",
+        "score": -1.2
       },
       {
         "id": "financials",
         "label": "금융",
         "symbol": "XLF",
-        "p1d": "-0.30%",
-        "p1w": "-1.77%",
-        "p1m": "-3.09%",
-        "score": -2.1
+        "p1d": "-2.72%",
+        "p1w": "-3.41%",
+        "p1m": "-6.21%",
+        "score": -4.5
       },
       {
         "id": "ai-growth",
         "label": "AI/성장",
         "symbol": "QQQ",
-        "p1d": "+0.61%",
-        "p1w": "-1.89%",
-        "p1m": "-3.78%",
-        "score": -2.2
+        "p1d": "-3.23%",
+        "p1w": "-5.89%",
+        "p1m": "-6.25%",
+        "score": -5.5
       },
       {
         "id": "semiconductor",
         "label": "반도체",
         "symbol": "SOXX",
-        "p1d": "+3.51%",
-        "p1w": "-3.97%",
-        "p1m": "-7.64%",
-        "score": -4.1
+        "p1d": "-5.02%",
+        "p1w": "-12.60%",
+        "p1m": "-12.18%",
+        "score": -10.9
       }
     ],
     "weeklySummary": [
-      "국면: Neutral (50/100) · 중립 비중 유지, 이벤트 확인 후 대응",
-      "강세 섹터: 에너지(XLE) -1.29% / +1.42%",
-      "약세 섹터: 반도체(SOXX) -3.97% / -7.64%"
+      "국면: Neutral (42/100) · 중립 비중 유지, 이벤트 확인 후 대응",
+      "강세 섹터: 에너지(XLE) -1.66% / -0.68%",
+      "약세 섹터: 반도체(SOXX) -12.60% / -12.18%"
     ]
   }
 };
