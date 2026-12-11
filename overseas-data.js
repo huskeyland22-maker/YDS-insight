@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.11 19:00 KST (자동 업데이트)",
+  "updatedAt": "2026.12.11 21:01 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,13 +27,13 @@ window.OVERSEAS_DATA = {
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.11 19:00 KST (자동 업데이트)",
+    "updatedAt": "2026.12.11 21:01 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.23",
-        "delta": "+0.08%",
+        "value": "USDJPY 161.19",
+        "delta": "+0.06%",
         "tone": "up"
       },
       {
