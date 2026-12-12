@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.12.12 04:55 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.12 11:57 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -7,22 +7,22 @@ window.PANIC_DATA = {
     {
       "id": "vix",
       "label": "VIX Index",
-      "value": "26.23",
-      "delta": "📈 +5.50",
+      "value": "23.25",
+      "delta": "📉 -2.98",
       "status": "🟡 주의",
       "tone": "watch",
       "weekTrend": "상승",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.macrotrends.net/2603/vix-volatility-index-historical-chart",
       "source": "yahoo",
-      "previousClose": 20.73,
-      "change": 5.5
+      "previousClose": 26.23,
+      "change": -2.98
     },
     {
       "id": "fng",
       "label": "CNN F&G",
-      "value": "25",
-      "delta": "📈 +1",
+      "value": "24",
+      "delta": "➡️ 0",
       "status": "🔴 공포",
       "tone": "alert",
       "weekTrend": "하락",
@@ -45,16 +45,16 @@ window.PANIC_DATA = {
     {
       "id": "skew",
       "label": "SKEW Index",
-      "value": "140.11",
-      "delta": "📈 +3.09",
+      "value": "140.92",
+      "delta": "📈 +0.81",
       "status": "🟡 주의",
       "tone": "watch",
       "weekTrend": "하락",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
       "source": "yahoo",
-      "previousClose": 137.02,
-      "change": 3.09
+      "previousClose": 140.11,
+      "change": 0.81
     },
     {
       "id": "putcall",
@@ -97,31 +97,31 @@ window.PANIC_DATA = {
     {
       "id": "move",
       "label": "MOVE Index",
-      "value": "86.09",
-      "delta": "📉 -2.65",
+      "value": "87.59",
+      "delta": "📈 +1.50",
       "status": "🟢 안정",
       "tone": "stable",
       "weekTrend": "하락",
       "actionGuide": "관망",
       "trendUrl": "https://fred.stlouisfed.org/series/MOVE",
       "source": "yahoo",
-      "previousClose": 88.74,
-      "change": -2.65
+      "previousClose": 86.09,
+      "change": 1.5
     },
     {
       "id": "vxn",
       "label": "VXN Index",
-      "value": "34.14",
-      "delta": "📈 +5.27",
+      "value": "31.02",
+      "delta": "📉 -3.12",
       "status": "🟡 주의",
       "tone": "watch",
       "weekTrend": "상승",
       "actionGuide": "분할매수",
       "trendUrl": "https://www.cboe.com/tradable_products/vix/vxn/",
       "source": "yahoo",
-      "previousClose": 28.87,
-      "change": 5.27
+      "previousClose": 34.14,
+      "change": -3.12
     }
   ],
-  "asOfDateET": "2026-12-10"
+  "asOfDateET": "2026-12-11"
 };

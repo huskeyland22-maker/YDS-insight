@@ -1,15 +1,15 @@
 {
   "vix": {
-    "now": 26.23,
-    "prev": 20.73
+    "now": 23.25,
+    "prev": 26.23
   },
   "putCall": {
     "now": 0.5,
     "prev": 0.5
   },
   "fearGreed": {
-    "now": 25,
-    "prev": 25
+    "now": 24,
+    "prev": 24
   },
   "bofa": {
     "now": 6.3,
@@ -20,14 +20,14 @@
     "prev": 3.65
   },
   "liquidity": {
-    "now": -1.91,
-    "prev": -1.97
+    "now": -1.95,
+    "prev": -1.91
   },
-  "dollar": 105.67,
+  "dollar": 105.49,
   "yieldCurve": null,
   "rate": {
     "now": 0.49,
     "prev": 0.49
   },
-  "updatedAt": "2026-12-12 04:55 KST · success"
+  "updatedAt": "2026-12-12 11:57 KST · success"
 }
