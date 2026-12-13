@@ -1,5 +1,5 @@
 window.TICKER_DATA = {
-  "updatedAt": "2026.12.13 08:49 KST (자동 업데이트)",
+  "updatedAt": "2026.12.13 10:38 KST (자동 업데이트)",
   "items": [
     {
       "label": "KOSPI",

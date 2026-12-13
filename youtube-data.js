@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.13 03:40 KST (자동 업데이트)",
+  "updatedAt": "2026.12.13 10:38 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=Qag5yefoZ2w",
-      "thumbUrl": "https://i.ytimg.com/vi/Qag5yefoZ2w/hqdefault.jpg",
-      "videoTitle": "[풀버전] 강남은 이미 꺾였다…2027년 서울 아파트가 위험한 이유| 경읽남과 토론합시다 | 김경민 교수",
-      "publishedAt": "2026-12-12T09:05:38+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=uALvxzvNt-8",
+      "thumbUrl": "https://i.ytimg.com/vi/uALvxzvNt-8/hqdefault.jpg",
+      "videoTitle": "[풀버전] 젠슨 황 사태는 끝나지 않았다…그런데 반도체 시장의 진짜 위험은 따로 있다 | 경읽남과 토론합시다 | 3자토론 유응준x노근창x김광석",
+      "publishedAt": "2026-12-12T21:05:22+00:00"
     },
     {
       "id": "sbs-explained",
