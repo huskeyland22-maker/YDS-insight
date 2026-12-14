@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026.12.14 03:08 KST (자동 업데이트)",
+  "updatedAt": "2026.12.14 10:27 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=qPA2cZ14I_0",
-      "thumbUrl": "https://i.ytimg.com/vi/qPA2cZ14I_0/hqdefault.jpg",
-      "videoTitle": "[🔴생방송] 산타랠리 오는가? '오라클/마이크론 실적'이 쟁점 [즉시분석]",
-      "publishedAt": "2026-12-13T14:59:48+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=jxe1pHwiHus",
+      "thumbUrl": "https://i.ytimg.com/vi/jxe1pHwiHus/hqdefault.jpg",
+      "videoTitle": "오라클과 마이크론 실적발표, 러트닉 상무부장관 청문회가 가져올 영향 [먼데이픽]",
+      "publishedAt": "2026-12-13T21:05:36+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=YzbpbX-u9Wc",
-      "thumbUrl": "https://i.ytimg.com/vi/YzbpbX-u9Wc/hqdefault.jpg",
-      "videoTitle": "연준과 AI가 흔든 미국 증시의 믿음",
-      "publishedAt": "2026-12-13T12:00:35+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=2ULLkZTpf6Q",
+      "thumbUrl": "https://i.ytimg.com/vi/2ULLkZTpf6Q/hqdefault.jpg",
+      "videoTitle": "[플러스 라이브]오라클·마이크론에 달린 산타랠리...MS 365, 또 서비스 장애",
+      "publishedAt": "2026-12-13T22:35:14+00:00"
     },
     {
       "id": "moneyinside",
