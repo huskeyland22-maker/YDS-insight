@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026.12.16 01:49 KST (자동 업데이트)",
+  "updatedAt": "2026.12.16 08:33 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=vyzSSMjmls8",
-      "thumbUrl": "https://i.ytimg.com/vi/vyzSSMjmls8/hqdefault.jpg",
-      "videoTitle": "[🔴생방송] (1)오라클 신용불안 양면성, (2)미국 PPI 물가쇼크 오는가? [즉시분석]",
-      "publishedAt": "2026-12-15T14:22:44+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=UC4VmCUaKsA",
+      "thumbUrl": "https://i.ytimg.com/vi/UC4VmCUaKsA/hqdefault.jpg",
+      "videoTitle": "AI를 멈추는 게 더 위험하다, 한국 경제가 절대 속도를 늦추면 안 되는 이유 | 김광석의 북리뷰 | 최태원의 질문 [1편]",
+      "publishedAt": "2026-12-15T21:05:11+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=wyKAHOHzLJ8",
-      "thumbUrl": "https://i.ytimg.com/vi/wyKAHOHzLJ8/hqdefault.jpg",
-      "videoTitle": "[박신영의 개장전 요것만-12월15일] 테슬라의 새로운 성장 동력...스페이스X의 주가 반등 분수령은?",
-      "publishedAt": "2026-12-15T14:57:40+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=3eZzdHmYyLM",
+      "thumbUrl": "https://i.ytimg.com/vi/3eZzdHmYyLM/hqdefault.jpg",
+      "videoTitle": "[김현석의 월나우-12월16일] 오라클 10% 폭등에도 나스닥, 다우 올해 손실(-) 전환...월가 \"반등 더 믿지마\"",
+      "publishedAt": "2026-12-15T22:49:53+00:00"
     },
     {
       "id": "moneyinside",
