@@ -1,10 +1,10 @@
 {
   "usdkrw": {
-    "value": 1338.03,
-    "change": 1.11
+    "value": 1338.73,
+    "change": 1.16
   },
   "dow": {
-    "value": 48499.6,
+    "value": 48499.55,
     "change": -1.01
   },
   "sp500": {
@@ -24,8 +24,8 @@
     "change": -0.5
   },
   "vix": {
-    "value": 23.25,
-    "change": -2.98
+    "value": 24.61,
+    "change": 1.36
   },
   "us10y": {
     "value": 4.388,
@@ -36,8 +36,8 @@
     "change": 854000
   },
   "dxy": {
-    "value": 105.96,
-    "change": 0.03
+    "value": 105.92,
+    "change": 0.39
   },
-  "updatedAt": "2026-12-15T04:41:40.798Z"
+  "updatedAt": "2026-12-15T07:09:56.440Z"
 }

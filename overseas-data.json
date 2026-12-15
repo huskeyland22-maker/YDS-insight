@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.15 13:41 KST (자동 업데이트)",
+  "updatedAt": "2026.12.15 16:09 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,20 +27,20 @@
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.15 13:41 KST (자동 업데이트)",
+    "updatedAt": "2026.12.15 16:09 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.80",
-        "delta": "+0.24%",
+        "value": "USDJPY 161.93",
+        "delta": "+0.32%",
         "tone": "up"
       },
       {
         "id": "dxy",
         "label": "달러 유동성",
-        "value": "Dollar Index 105.96",
-        "delta": "+0.03%",
+        "value": "Dollar Index 105.92",
+        "delta": "+0.39%",
         "tone": "up"
       },
       {
@@ -60,13 +60,13 @@
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 23.25 / HY 3.80%",
-        "delta": "VIX -2.98% · HY +0.04%",
-        "tone": "flat"
+        "value": "VIX 24.61 / HY 3.80%",
+        "delta": "VIX +1.36% · HY +0.04%",
+        "tone": "down"
       }
     ],
     "regime": {
-      "score": 50,
+      "score": 42,
       "state": "Neutral",
       "action": "중립 비중 유지, 이벤트 확인 후 대응",
       "history": [
@@ -96,7 +96,7 @@
         },
         {
           "d": "2026.12.15",
-          "s": 50
+          "s": 42
         }
       ]
     }
@@ -141,7 +141,7 @@
       }
     ],
     "weeklySummary": [
-      "국면: Neutral (50/100) · 중립 비중 유지, 이벤트 확인 후 대응",
+      "국면: Neutral (42/100) · 중립 비중 유지, 이벤트 확인 후 대응",
       "강세 섹터: AI/성장(QQQ) -1.92% / -8.19%",
       "약세 섹터: 반도체(SOXX) -1.90% / -16.54%"
     ]
