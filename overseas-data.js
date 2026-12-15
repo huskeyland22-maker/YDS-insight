@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.15 16:09 KST (자동 업데이트)",
+  "updatedAt": "2026.12.16 01:49 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "-7.94%",
       "p1m": "-53.14%",
       "mdd": "-89.79%",
-      "updatedAt": "2026.12.15"
+      "updatedAt": "2026.12.16"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "-6.30%",
       "p1m": "-26.42%",
       "mdd": "-49.48%",
-      "updatedAt": "2026.12.15"
+      "updatedAt": "2026.12.16"
     },
     {
       "symbol": "SSO",
@@ -23,17 +23,17 @@ window.OVERSEAS_DATA = {
       "p1w": "-6.71%",
       "p1m": "-16.15%",
       "mdd": "-21.83%",
-      "updatedAt": "2026.12.15"
+      "updatedAt": "2026.12.16"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.15 16:09 KST (자동 업데이트)",
+    "updatedAt": "2026.12.16 01:49 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.93",
-        "delta": "+0.32%",
+        "value": "USDJPY 161.91",
+        "delta": "+0.31%",
         "tone": "up"
       },
       {
@@ -71,10 +71,6 @@ window.OVERSEAS_DATA = {
       "action": "중립 비중 유지, 이벤트 확인 후 대응",
       "history": [
         {
-          "d": "2026.12.09",
-          "s": 82
-        },
-        {
           "d": "2026.12.10",
           "s": 50
         },
@@ -96,6 +92,10 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.15",
+          "s": 42
+        },
+        {
+          "d": "2026.12.16",
           "s": 42
         }
       ]
