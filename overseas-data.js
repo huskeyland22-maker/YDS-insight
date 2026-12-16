@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.17 00:10 KST (자동 업데이트)",
+  "updatedAt": "2026.12.17 04:43 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,13 +27,13 @@ window.OVERSEAS_DATA = {
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.17 00:10 KST (자동 업데이트)",
+    "updatedAt": "2026.12.17 04:43 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.97",
-        "delta": "+0.13%",
+        "value": "USDJPY 162.23",
+        "delta": "+0.29%",
         "tone": "up"
       },
       {
@@ -60,8 +60,8 @@ window.OVERSEAS_DATA = {
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 25.40 / HY 3.85%",
-        "delta": "VIX +0.79% · HY +0.05%",
+        "value": "VIX 25.40 / HY 3.91%",
+        "delta": "VIX +0.79% · HY +0.06%",
         "tone": "down"
       }
     ],
