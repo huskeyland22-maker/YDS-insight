@@ -8,16 +8,16 @@
     "prev": 0.5
   },
   "fearGreed": {
-    "now": 23,
-    "prev": 23
+    "now": 30,
+    "prev": 30
   },
   "bofa": {
     "now": 6.3,
     "prev": 6.3
   },
   "highYield": {
-    "now": 3.91,
-    "prev": 3.85
+    "now": 3.89,
+    "prev": 3.91
   },
   "liquidity": {
     "now": -1.92,
@@ -29,5 +29,5 @@
     "now": 0.49,
     "prev": 0.49
   },
-  "updatedAt": "2026-12-17 23:56 KST · success"
+  "updatedAt": "2026-12-18 01:09 KST · success"
 }
