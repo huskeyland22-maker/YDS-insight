@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026.12.17 14:10 KST (자동 업데이트)",
+  "updatedAt": "2026.12.17 19:14 KST (자동 업데이트)",
   "items": [
     {
       "label": "KOSPI",
-      "value": "5,121.75",
-      "delta": "+1.63%",
+      "value": "5,153.66",
+      "delta": "+2.26%",
       "direction": "up"
     },
     {
       "label": "KOSDAQ",
-      "value": "737.13",
-      "delta": "+0.63%",
+      "value": "743.46",
+      "delta": "+1.49%",
       "direction": "up"
     },
     {
@@ -27,9 +27,9 @@
     },
     {
       "label": "Dollar Index",
-      "value": "106.49",
-      "delta": "-0.12%",
-      "direction": "down"
+      "value": "106.62",
+      "delta": "+0.85%",
+      "direction": "up"
     },
     {
       "label": "NASDAQ 100",
@@ -39,8 +39,8 @@
     },
     {
       "label": "USD/KRW",
-      "value": "1,348.63",
-      "delta": "+0.58%",
+      "value": "1,345.69",
+      "delta": "+0.36%",
       "direction": "up"
     },
     {

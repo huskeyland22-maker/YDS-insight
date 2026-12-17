@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.12.17 12:16 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.17 19:14 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -25,7 +25,7 @@ window.PANIC_DATA = {
       "delta": "➡️ 0",
       "status": "🔴 공포",
       "tone": "alert",
-      "weekTrend": "하락",
+      "weekTrend": "보합",
       "actionGuide": "헤지점검",
       "trendUrl": "https://edition.cnn.com/markets/fear-and-greed",
       "source": "cnn"
