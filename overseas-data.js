@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.18 23:47 KST (자동 업데이트)",
+  "updatedAt": "2026.12.19 00:59 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+47.58%",
       "p1m": "-8.09%",
       "mdd": "-85.01%",
-      "updatedAt": "2026.12.18"
+      "updatedAt": "2026.12.19"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "+16.07%",
       "p1m": "-0.58%",
       "mdd": "-40.94%",
-      "updatedAt": "2026.12.18"
+      "updatedAt": "2026.12.19"
     },
     {
       "symbol": "SSO",
@@ -23,17 +23,17 @@ window.OVERSEAS_DATA = {
       "p1w": "+4.21%",
       "p1m": "-4.81%",
       "mdd": "-17.07%",
-      "updatedAt": "2026.12.18"
+      "updatedAt": "2026.12.19"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.18 23:47 KST (자동 업데이트)",
+    "updatedAt": "2026.12.19 00:59 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.74",
-        "delta": "-0.25%",
+        "value": "USDJPY 161.68",
+        "delta": "-0.29%",
         "tone": "up"
       },
       {
@@ -71,10 +71,6 @@ window.OVERSEAS_DATA = {
       "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
         {
-          "d": "2026.12.12",
-          "s": 82
-        },
-        {
           "d": "2026.12.13",
           "s": 82
         },
@@ -96,6 +92,10 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.18",
+          "s": 82
+        },
+        {
+          "d": "2026.12.19",
           "s": 82
         }
       ]

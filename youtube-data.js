@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.18 18:54 KST (자동 업데이트)",
+  "updatedAt": "2026.12.19 00:59 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=kad-_gjKwdw",
-      "thumbUrl": "https://i.ytimg.com/vi/kad-_gjKwdw/hqdefault.jpg",
-      "videoTitle": "[박신영의 클로징벨 요것만-12월18일] 간만에 부는 뉴욕증시 훈풍...약세장 랠리라도 기회잡는 월가",
-      "publishedAt": "2026-12-17T21:45:58+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=s3WBmBMyg3E",
+      "thumbUrl": "https://i.ytimg.com/vi/s3WBmBMyg3E/hqdefault.jpg",
+      "videoTitle": "반토막 엔비디아의 반등..'빅쇼트' 버리도 베팅 | AI 대장주 꿰찬 앤트로픽, 질주 이어질까 | 갑자기 널뛰는 미 증시...단기 반등일까, 강세장 부활인가 | 월가백브리핑",
+      "publishedAt": "2026-12-18T14:24:23+00:00"
     },
     {
       "id": "moneyinside",
