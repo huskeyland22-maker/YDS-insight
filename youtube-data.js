@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.18 01:09 KST (자동 업데이트)",
+  "updatedAt": "2026.12.18 11:21 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=jPnnFVmjmGE",
-      "thumbUrl": "https://i.ytimg.com/vi/jPnnFVmjmGE/hqdefault.jpg",
-      "videoTitle": "코스피 아직 바닥 아닙니다, 2027년 증시가 더 위험해질 수 있는 이유 | 경읽남과 토론합시다 | 김영익 교수 [1편]",
-      "publishedAt": "2026-12-17T09:05:15+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=iBfl1WpD0bE",
+      "thumbUrl": "https://i.ytimg.com/vi/iBfl1WpD0bE/hqdefault.jpg",
+      "videoTitle": "[속보] 마이크론, 실적 호조에도 가이던스 실망감…시간외 주가 급락 [즉시분석]",
+      "publishedAt": "2026-12-17T21:58:15+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=C_DfX7ZPUng",
-      "thumbUrl": "https://i.ytimg.com/vi/C_DfX7ZPUng/hqdefault.jpg",
-      "videoTitle": "[박신영의 개장전 요것만-12월17일] 트럼프의 엔비디아 구출작전...마이크론 실적 앞두고 월가 긴장",
-      "publishedAt": "2026-12-17T14:58:22+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=kad-_gjKwdw",
+      "thumbUrl": "https://i.ytimg.com/vi/kad-_gjKwdw/hqdefault.jpg",
+      "videoTitle": "[박신영의 클로징벨 요것만-12월18일] 간만에 부는 뉴욕증시 훈풍...약세장 랠리라도 기회잡는 월가",
+      "publishedAt": "2026-12-17T21:45:58+00:00"
     },
     {
       "id": "moneyinside",
