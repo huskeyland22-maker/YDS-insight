@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.19 18:29 KST (자동 업데이트)",
+  "updatedAt": "2026.12.20 00:15 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=Pg_8RrI8azU",
-      "thumbUrl": "https://i.ytimg.com/vi/Pg_8RrI8azU/hqdefault.jpg",
-      "videoTitle": "엔비디아 무이자할부의 속내...월가가 보는 마이크론의 고점 | 월가백브리핑",
-      "publishedAt": "2026-12-19T03:00:22+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=4bcqTTBSCrk",
+      "thumbUrl": "https://i.ytimg.com/vi/4bcqTTBSCrk/hqdefault.jpg",
+      "videoTitle": "앤트로픽, 아셴브레너가 맞다?...'자비스' 꺼낸 오픈AI | 월가백브리핑",
+      "publishedAt": "2026-12-19T11:00:02+00:00"
     },
     {
       "id": "moneyinside",
