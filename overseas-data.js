@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.19 05:23 KST (자동 업데이트)",
+  "updatedAt": "2026.12.19 11:14 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,20 +27,20 @@ window.OVERSEAS_DATA = {
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.19 05:23 KST (자동 업데이트)",
+    "updatedAt": "2026.12.19 11:14 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.69",
-        "delta": "-0.28%",
+        "value": "USDJPY 161.50",
+        "delta": "-0.40%",
         "tone": "up"
       },
       {
         "id": "dxy",
         "label": "달러 유동성",
-        "value": "Dollar Index 106.05",
-        "delta": "-0.53%",
+        "value": "Dollar Index 106.44",
+        "delta": "+0.37%",
         "tone": "up"
       },
       {
@@ -60,13 +60,13 @@ window.OVERSEAS_DATA = {
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 20.38 / HY 3.89%",
-        "delta": "VIX -3.39% · HY -0.02%",
-        "tone": "flat"
+        "value": "VIX 17.39 / HY 3.71%",
+        "delta": "VIX -2.99% · HY -0.18%",
+        "tone": "up"
       }
     ],
     "regime": {
-      "score": 82,
+      "score": 90,
       "state": "Risk-on",
       "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
@@ -96,7 +96,7 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.19",
-          "s": 82
+          "s": 90
         }
       ]
     }
@@ -141,7 +141,7 @@ window.OVERSEAS_DATA = {
       }
     ],
     "weeklySummary": [
-      "국면: Risk-on (82/100) · 성장/섹터 ETF는 눌림 분할 접근",
+      "국면: Risk-on (90/100) · 성장/섹터 ETF는 눌림 분할 접근",
       "강세 섹터: 반도체(SOXX) +15.57% / +5.17%",
       "약세 섹터: 에너지(XLE) -5.02% / -7.37%"
     ]
