@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026.12.19 11:14 KST (자동 업데이트)",
+  "updatedAt": "2026.12.19 18:29 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=Hs6rBFRCxIQ",
-      "thumbUrl": "https://i.ytimg.com/vi/Hs6rBFRCxIQ/hqdefault.jpg",
-      "videoTitle": "[통합풀버전] 반도체 주가는 폭락했는데 업계는 이해 못 한다? 슈퍼사이클이 끝나지 않은 진짜 이유 | 경읽남과 토론합시다 | 3자토론 유응준x노근창x김광석",
-      "publishedAt": "2026-12-18T22:05:08+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=lvn6KRgKAgY",
+      "thumbUrl": "https://i.ytimg.com/vi/lvn6KRgKAgY/hqdefault.jpg",
+      "videoTitle": "[풀버전] 인구가 줄면 집값도 떨어진다? 서울 아파트의 진짜 가격 결정 요인 | 경읽남과 토론합시다 | 손진석 기자",
+      "publishedAt": "2026-12-19T09:05:00+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=Z02G1DXRn6o",
-      "thumbUrl": "https://i.ytimg.com/vi/Z02G1DXRn6o/hqdefault.jpg",
-      "videoTitle": "AI 버블 이미 빠졌다? 에드 야데니가 지금 사라는 종목ㅣ직격인터뷰",
-      "publishedAt": "2026-12-19T00:00:29+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=Pg_8RrI8azU",
+      "thumbUrl": "https://i.ytimg.com/vi/Pg_8RrI8azU/hqdefault.jpg",
+      "videoTitle": "엔비디아 무이자할부의 속내...월가가 보는 마이크론의 고점 | 월가백브리핑",
+      "publishedAt": "2026-12-19T03:00:22+00:00"
     },
     {
       "id": "moneyinside",

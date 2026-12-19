@@ -6,7 +6,7 @@
   },
   {
     "symbol": "DOW",
-    "price": 49574.6,
+    "price": 49574.63,
     "change": 1.23
   },
   {
@@ -21,8 +21,8 @@
   },
   {
     "symbol": "DXY",
-    "price": 106.44,
-    "change": 0.37
+    "price": 106.29,
+    "change": 0.23
   },
   {
     "symbol": "US10Y",
