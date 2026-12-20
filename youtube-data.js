@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.20 00:15 KST (자동 업데이트)",
+  "updatedAt": "2026.12.20 10:56 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=lvn6KRgKAgY",
-      "thumbUrl": "https://i.ytimg.com/vi/lvn6KRgKAgY/hqdefault.jpg",
-      "videoTitle": "[풀버전] 인구가 줄면 집값도 떨어진다? 서울 아파트의 진짜 가격 결정 요인 | 경읽남과 토론합시다 | 손진석 기자",
-      "publishedAt": "2026-12-19T09:05:00+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=o77iKZjyg_8",
+      "thumbUrl": "https://i.ytimg.com/vi/o77iKZjyg_8/hqdefault.jpg",
+      "videoTitle": "[풀버전] AI 금융부실, 버블 붕괴의 시작인가? 장단기 금리 역전이 보내는 위험 신호 | 김광석의 북리뷰 | 최태원의 질문",
+      "publishedAt": "2026-12-19T21:05:33+00:00"
     },
     {
       "id": "sbs-explained",
