@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.20 10:56 KST (자동 업데이트)",
+  "updatedAt": "2026.12.20 18:37 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=o77iKZjyg_8",
-      "thumbUrl": "https://i.ytimg.com/vi/o77iKZjyg_8/hqdefault.jpg",
-      "videoTitle": "[풀버전] AI 금융부실, 버블 붕괴의 시작인가? 장단기 금리 역전이 보내는 위험 신호 | 김광석의 북리뷰 | 최태원의 질문",
-      "publishedAt": "2026-12-19T21:05:33+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=TGoi2xeWG-o",
+      "thumbUrl": "https://i.ytimg.com/vi/TGoi2xeWG-o/hqdefault.jpg",
+      "videoTitle": "장단기 금리 역전됐다, 주식시장과 채권시장이 보내는 경고 | 경읽남과 토론합시다 | 김영익 교수 [2편]",
+      "publishedAt": "2026-12-20T09:05:34+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=4bcqTTBSCrk",
-      "thumbUrl": "https://i.ytimg.com/vi/4bcqTTBSCrk/hqdefault.jpg",
-      "videoTitle": "앤트로픽, 아셴브레너가 맞다?...'자비스' 꺼낸 오픈AI | 월가백브리핑",
-      "publishedAt": "2026-12-19T11:00:02+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=1-nmWCYm9w8",
+      "thumbUrl": "https://i.ytimg.com/vi/1-nmWCYm9w8/hqdefault.jpg",
+      "videoTitle": "산타랠리 아니라 감마랠리?...매수 타이밍 \"OO만 봐라\" | 월가백브리핑",
+      "publishedAt": "2026-12-20T03:00:09+00:00"
     },
     {
       "id": "moneyinside",
