@@ -1,5 +1,5 @@
 window.TICKER_DATA = {
-  "updatedAt": "2026.12.22 02:41 KST (자동 업데이트)",
+  "updatedAt": "2026.12.22 04:36 KST (자동 업데이트)",
   "items": [
     {
       "label": "KOSPI",
@@ -39,8 +39,8 @@ window.TICKER_DATA = {
     },
     {
       "label": "USD/KRW",
-      "value": "1,333.87",
-      "delta": "-0.37%",
+      "value": "1,333.45",
+      "delta": "-0.40%",
       "direction": "down"
     },
     {
