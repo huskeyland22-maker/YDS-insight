@@ -8,8 +8,8 @@
     "prev": 0.5
   },
   "fearGreed": {
-    "now": 40,
-    "prev": 40
+    "now": 39,
+    "prev": 39
   },
   "bofa": {
     "now": 6.3,
@@ -23,11 +23,11 @@
     "now": -1.93,
     "prev": -1.95
   },
-  "dollar": 106.32,
+  "dollar": 106.29,
   "yieldCurve": null,
   "rate": {
     "now": 0.5,
     "prev": 0.5
   },
-  "updatedAt": "2026-12-21 13:44 KST · success"
+  "updatedAt": "2026-12-21 19:58 KST · success"
 }
