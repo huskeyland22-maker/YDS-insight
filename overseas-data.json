@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.23 19:36 KST (자동 업데이트)",
+  "updatedAt": "2026.12.23 20:15 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,13 +27,13 @@
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.23 19:36 KST (자동 업데이트)",
+    "updatedAt": "2026.12.23 20:15 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.75",
-        "delta": "+0.03%",
+        "value": "USDJPY 161.73",
+        "delta": "+0.02%",
         "tone": "up"
       },
       {
