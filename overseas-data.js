@@ -1,74 +1,74 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2026.12.23 09:13 KST (자동 업데이트)",
+  "updatedAt": "2026.12.23 12:20 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
-      "p1d": "-13.77%",
-      "p1w": "+26.58%",
-      "p1m": "+23.54%",
-      "mdd": "-87.32%",
+      "p1d": "-2.28%",
+      "p1w": "+44.06%",
+      "p1m": "-2.34%",
+      "mdd": "-85.29%",
       "updatedAt": "2026.12.23"
     },
     {
       "symbol": "TQQQ",
-      "p1d": "-3.89%",
-      "p1w": "+21.29%",
-      "p1m": "+26.41%",
-      "mdd": "-40.29%",
+      "p1d": "+0.58%",
+      "p1w": "+22.99%",
+      "p1m": "+10.57%",
+      "mdd": "-37.87%",
       "updatedAt": "2026.12.23"
     },
     {
       "symbol": "SSO",
-      "p1d": "-0.81%",
-      "p1w": "+12.44%",
-      "p1m": "+10.81%",
-      "mdd": "-14.35%",
+      "p1d": "+1.20%",
+      "p1w": "+10.46%",
+      "p1m": "+3.81%",
+      "mdd": "-13.65%",
       "updatedAt": "2026.12.23"
     }
   ],
   "flow": {
-    "updatedAt": "2026.12.23 09:13 KST (자동 업데이트)",
+    "updatedAt": "2026.12.23 12:20 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 161.55",
-        "delta": "-0.09%",
+        "value": "USDJPY 161.65",
+        "delta": "-0.03%",
         "tone": "up"
       },
       {
         "id": "dxy",
         "label": "달러 유동성",
-        "value": "Dollar Index 106.16",
-        "delta": "-0.12%",
+        "value": "Dollar Index 106.19",
+        "delta": "+0.03%",
         "tone": "up"
       },
       {
         "id": "qqq_tlt",
         "label": "기관 프록시",
-        "value": "QQQ/TLT 8.377",
-        "delta": "-1.17%",
-        "tone": "down"
+        "value": "QQQ/TLT 8.477",
+        "delta": "+0.46%",
+        "tone": "up"
       },
       {
         "id": "hyg_lqd",
         "label": "신용 체력",
         "value": "HYG/LQD 0.740",
-        "delta": "-0.00%",
-        "tone": "down"
+        "delta": "+0.38%",
+        "tone": "up"
       },
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 17.00 / HY 3.57%",
-        "delta": "VIX -0.39% · HY -0.08%",
+        "value": "VIX 17.35 / HY 3.57%",
+        "delta": "VIX +0.35% · HY -0.08%",
         "tone": "up"
       }
     ],
     "regime": {
-      "score": 58,
-      "state": "Neutral",
-      "action": "중립 비중 유지, 이벤트 확인 후 대응",
+      "score": 90,
+      "state": "Risk-on",
+      "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
         {
           "d": "2026.12.17",
@@ -96,7 +96,7 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2026.12.23",
-          "s": 58
+          "s": 90
         }
       ]
     }
@@ -107,43 +107,43 @@ window.OVERSEAS_DATA = {
         "id": "semiconductor",
         "label": "반도체",
         "symbol": "SOXX",
-        "p1d": "-4.68%",
-        "p1w": "+9.51%",
-        "p1m": "+13.95%",
-        "score": 8.7
+        "p1d": "-0.82%",
+        "p1w": "+14.04%",
+        "p1m": "+6.94%",
+        "score": 7.9
       },
       {
         "id": "ai-growth",
         "label": "AI/성장",
         "symbol": "QQQ",
-        "p1d": "-1.30%",
-        "p1w": "+6.81%",
-        "p1m": "+9.98%",
-        "score": 6.6
+        "p1d": "+0.01%",
+        "p1w": "+7.31%",
+        "p1m": "+5.11%",
+        "score": 4.9
       },
       {
         "id": "energy",
         "label": "에너지",
         "symbol": "XLE",
-        "p1d": "+1.49%",
-        "p1w": "+7.88%",
-        "p1m": "+1.55%",
-        "score": 3.8
+        "p1d": "+0.83%",
+        "p1w": "+3.89%",
+        "p1m": "-0.56%",
+        "score": 1.3
       },
       {
         "id": "financials",
         "label": "금융",
         "symbol": "XLF",
-        "p1d": "+0.55%",
-        "p1w": "+4.62%",
-        "p1m": "+1.25%",
-        "score": 2.3
+        "p1d": "+0.07%",
+        "p1w": "+2.40%",
+        "p1m": "-1.13%",
+        "score": 0.3
       }
     ],
     "weeklySummary": [
-      "국면: Neutral (58/100) · 중립 비중 유지, 이벤트 확인 후 대응",
-      "강세 섹터: 반도체(SOXX) +9.51% / +13.95%",
-      "약세 섹터: 금융(XLF) +4.62% / +1.25%"
+      "국면: Risk-on (90/100) · 성장/섹터 ETF는 눌림 분할 접근",
+      "강세 섹터: 반도체(SOXX) +14.04% / +6.94%",
+      "약세 섹터: 금융(XLF) +2.40% / -1.13%"
     ]
   }
 };

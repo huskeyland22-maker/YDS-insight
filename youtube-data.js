@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.23 02:18 KST (자동 업데이트)",
+  "updatedAt": "2026.12.23 12:20 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=yXA0jh5f8z4",
-      "thumbUrl": "https://i.ytimg.com/vi/yXA0jh5f8z4/hqdefault.jpg",
-      "videoTitle": "AI발 금융위기 정말 오는가? 2027년 증시를 뒤흔들 '두 가지 변수' | 경제학교 월간특강 [1편]",
-      "publishedAt": "2026-12-22T09:05:34+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=E0ZgaFpLCQA",
+      "thumbUrl": "https://i.ytimg.com/vi/E0ZgaFpLCQA/hqdefault.jpg",
+      "videoTitle": "AI 투자는 줄어드는데 기술 발전은 빨라진다? 2027년 AI 시장 대전환 | 경읽남과 토론합시다 | 3자토론 김작가x박정호x김광석 [2편]",
+      "publishedAt": "2026-12-22T21:05:29+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=GIxRQrgdyKg",
-      "thumbUrl": "https://i.ytimg.com/vi/GIxRQrgdyKg/hqdefault.jpg",
-      "videoTitle": "[박신영의 개장전 요것만-12월22일] 美, AI칩 중국 수출 통제에 산타랠리 조기 종료 우려",
-      "publishedAt": "2026-12-22T14:53:31+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=RzkSeNJ2EEw",
+      "thumbUrl": "https://i.ytimg.com/vi/RzkSeNJ2EEw/hqdefault.jpg",
+      "videoTitle": "산타랠리 기대하기보다 내년 전략에 집중하라는 월가 조언을 전합니다. | 월가아나토미",
+      "publishedAt": "2026-12-23T01:22:39+00:00"
     },
     {
       "id": "moneyinside",
