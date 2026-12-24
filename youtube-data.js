@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.24 19:45 KST (자동 업데이트)",
+  "updatedAt": "2026.12.25 01:54 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=ey3pRQa_Sw8",
-      "thumbUrl": "https://i.ytimg.com/vi/ey3pRQa_Sw8/hqdefault.jpg",
-      "videoTitle": "차고에서 창업, 주방에서 재창업…빅테크는 지금 ‘파운더 모드’ | 김인엽의 실리콘밸리나우",
-      "publishedAt": "2026-12-24T09:00:39+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=spPOFu1IYS8",
+      "thumbUrl": "https://i.ytimg.com/vi/spPOFu1IYS8/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월24일] 산타랠리 시작?... 금·은도 들썩 | 월가가 주목한 27년간 단 두 번의 신호",
+      "publishedAt": "2026-12-24T14:53:37+00:00"
     },
     {
       "id": "moneyinside",
