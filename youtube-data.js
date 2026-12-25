@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.25 19:54 KST (자동 업데이트)",
+  "updatedAt": "2026.12.26 01:56 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=DfNmCZJc-MA",
-      "thumbUrl": "https://i.ytimg.com/vi/DfNmCZJc-MA/hqdefault.jpg",
-      "videoTitle": "[박신영의 클로징벨 요것만-12월25일] 산타랠리 첫날, 트럼프 결국 서명 예고 | 스페이스x가 AI 랠리 살릴까",
-      "publishedAt": "2026-12-24T21:46:38+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=23_PT9890gw",
+      "thumbUrl": "https://i.ytimg.com/vi/23_PT9890gw/hqdefault.jpg",
+      "videoTitle": "\"S&P, 7천 밑돈 뒤에야 반등\"…맨그룹이 본 2027년 승자와 패자ㅣ직격 인터뷰",
+      "publishedAt": "2026-12-25T13:00:21+00:00"
     },
     {
       "id": "moneyinside",
