@@ -1,8 +1,8 @@
 [
   {
     "symbol": "USDKRW",
-    "price": 1332.98,
-    "change": -0.25
+    "price": 1333.1,
+    "change": -0.24
   },
   {
     "symbol": "DOW",
@@ -31,7 +31,7 @@
   },
   {
     "symbol": "VIX",
-    "price": 15.68,
-    "change": -1.67
+    "price": 14.82,
+    "change": -0.86
   }
 ]
