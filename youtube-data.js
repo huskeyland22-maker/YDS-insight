@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.26 12:03 KST (자동 업데이트)",
+  "updatedAt": "2026.12.26 19:25 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=UkxIJcP-tZg",
-      "thumbUrl": "https://i.ytimg.com/vi/UkxIJcP-tZg/hqdefault.jpg",
-      "videoTitle": "[풀버전] 집값은 떨어지는데 전셋값은 폭등한다, 2027년 부동산 시장의 역설 | 경읽남과 토론합시다 | 박원갑 박사",
-      "publishedAt": "2026-12-25T22:05:17+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=2dXs2zsiobw",
+      "thumbUrl": "https://i.ytimg.com/vi/2dXs2zsiobw/hqdefault.jpg",
+      "videoTitle": "금리인상 마지막 고비, 2027년 증시에 유동성이 몰려오는 시점은? | 경제학교 월간특강 [3편]",
+      "publishedAt": "2026-12-26T09:05:12+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=2EumXOsOZwg",
-      "thumbUrl": "https://i.ytimg.com/vi/2EumXOsOZwg/hqdefault.jpg",
-      "videoTitle": "버핏이 남기고 간 달콤한 유산…한 병 팔면 62%가 남는 140년 코카콜라의 비밀 | 바이아메리카 in 뉴욕",
-      "publishedAt": "2026-12-26T00:00:17+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=jil30yHje-M",
+      "thumbUrl": "https://i.ytimg.com/vi/jil30yHje-M/hqdefault.jpg",
+      "videoTitle": "트럼프 서명한다지만...무역 전쟁 피한다? | 월가백브리핑",
+      "publishedAt": "2026-12-26T03:00:22+00:00"
     },
     {
       "id": "moneyinside",
