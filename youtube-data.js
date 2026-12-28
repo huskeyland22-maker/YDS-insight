@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.28 21:00 KST (자동 업데이트)",
+  "updatedAt": "2026.12.29 05:26 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=dhjV93Wis_o",
-      "thumbUrl": "https://i.ytimg.com/vi/dhjV93Wis_o/hqdefault.jpg",
-      "videoTitle": "한국만 뜨거운 '핵잠'…미국이 미적지근한 까닭 | 이상은의 워싱턴나우",
-      "publishedAt": "2026-12-28T04:30:37+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=sN_G3wdI6fQ",
+      "thumbUrl": "https://i.ytimg.com/vi/sN_G3wdI6fQ/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월28일] 산타랠리에 날아든 변수...부자들은 AI 줄인다",
+      "publishedAt": "2026-12-28T14:55:43+00:00"
     },
     {
       "id": "moneyinside",
