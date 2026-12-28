@@ -1,5 +1,5 @@
 window.PANIC_DATA = {
-  "updatedAt": "2026.12.28 11:52 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.28 21:00 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -22,7 +22,7 @@ window.PANIC_DATA = {
       "id": "fng",
       "label": "CNN F&G",
       "value": "54",
-      "delta": "📈 +6",
+      "delta": "➡️ 0",
       "status": "🟢 중립",
       "tone": "stable",
       "weekTrend": "상승",
