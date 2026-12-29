@@ -23,11 +23,11 @@
     "now": -1.97,
     "prev": -1.84
   },
-  "dollar": null,
+  "dollar": 106.4,
   "yieldCurve": null,
   "rate": {
-    "now": null,
-    "prev": null
+    "now": 0.5,
+    "prev": 0.5
   },
-  "updatedAt": "2026-12-29 13:39 KST · success"
+  "updatedAt": "2026-12-29 20:25 KST · success"
 }
