@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.29 20:25 KST (자동 업데이트)",
+  "updatedAt": "2026.12.30 02:37 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=aYuYeRqyEBI",
-      "thumbUrl": "https://i.ytimg.com/vi/aYuYeRqyEBI/hqdefault.jpg",
-      "videoTitle": "[박신영의 클로징벨 요것만-12월29일] 쿠바발 충격, 중국발 악재...마이크론엔 CXMT 역습",
-      "publishedAt": "2026-12-28T21:38:14+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=7cfvgnisljw",
+      "thumbUrl": "https://i.ytimg.com/vi/7cfvgnisljw/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월29일] 월가 강세론자의 경고...산타랠리 또다른 복병은?",
+      "publishedAt": "2026-12-29T14:53:51+00:00"
     },
     {
       "id": "moneyinside",
