@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.30 20:00 KST (자동 업데이트)",
+  "updatedAt": "2026.12.31 02:22 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=SqyMvH6lf_8",
-      "thumbUrl": "https://i.ytimg.com/vi/SqyMvH6lf_8/hqdefault.jpg",
-      "videoTitle": "트럼프가 그리는 새로운 세계 질서 | 월가아나토미",
-      "publishedAt": "2026-12-30T01:00:23+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=kI_RXrwvw9E",
+      "thumbUrl": "https://i.ytimg.com/vi/kI_RXrwvw9E/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월30일] 심상치 않은 달러 질주...엔비디아 겨냥한 삼각동맹",
+      "publishedAt": "2026-12-30T15:00:31+00:00"
     },
     {
       "id": "moneyinside",

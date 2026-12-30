@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026.12.30 20:00 KST (자동 업데이트 · Python)",
+  "updatedAt": "2026.12.31 02:22 KST (자동 업데이트 · Python)",
   "signalExtras": {
     "t10y2y": null
   },
@@ -21,8 +21,8 @@
     {
       "id": "fng",
       "label": "CNN F&G",
-      "value": "49",
-      "delta": "➡️ 0",
+      "value": "45",
+      "delta": "📉 -4",
       "status": "🟢 중립",
       "tone": "stable",
       "weekTrend": "하락",
@@ -71,7 +71,7 @@
     {
       "id": "hy",
       "label": "HY 금리 스프레드",
-      "value": "3.52%",
+      "value": "3.51%",
       "delta": "📉 -0.01%",
       "status": "🟢 안정",
       "tone": "stable",
@@ -79,7 +79,7 @@
       "actionGuide": "관망",
       "trendUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "source": "fred",
-      "previousClose": 3.53,
+      "previousClose": 3.52,
       "change": -0.01
     },
     {
