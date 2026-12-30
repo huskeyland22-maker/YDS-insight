@@ -1,33 +1,33 @@
 [
   {
     "symbol": "USDKRW",
-    "price": 1335.49,
-    "change": -0.12
+    "price": 1335.15,
+    "change": -0.15
   },
   {
     "symbol": "DOW",
-    "price": 50455.94,
-    "change": -0.05
+    "price": 49962.51,
+    "change": -0.98
   },
   {
     "symbol": "SP500",
-    "price": 7393.4,
-    "change": -0.34
+    "price": 7331.44,
+    "change": -0.84
   },
   {
     "symbol": "NASDAQ",
-    "price": 27755.77,
-    "change": -0.6
+    "price": 27555.18,
+    "change": -0.72
   },
   {
     "symbol": "DXY",
-    "price": 106.81,
-    "change": 0.39
+    "price": 106.99,
+    "change": 0.17
   },
   {
     "symbol": "US10Y",
     "price": 0.51,
-    "change": 0.56
+    "change": -0.16
   },
   {
     "symbol": "VIX",
