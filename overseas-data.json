@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027.01.01 01:05 KST (자동 업데이트)",
+  "updatedAt": "2027.01.01 02:35 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,13 +27,13 @@
     }
   ],
   "flow": {
-    "updatedAt": "2027.01.01 01:05 KST (자동 업데이트)",
+    "updatedAt": "2027.01.01 02:35 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 162.75",
-        "delta": "+0.01%",
+        "value": "USDJPY 162.87",
+        "delta": "+0.08%",
         "tone": "up"
       },
       {
@@ -60,8 +60,8 @@
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 16.82 / HY 3.51%",
-        "delta": "VIX +1.27% · HY -0.01%",
+        "value": "VIX 16.82 / HY 3.56%",
+        "delta": "VIX +1.27% · HY +0.05%",
         "tone": "up"
       }
     ],

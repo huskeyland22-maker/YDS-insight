@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2026.12.31 20:22 KST (자동 업데이트)",
+  "updatedAt": "2027.01.01 02:35 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=22uVx5GruWU",
-      "thumbUrl": "https://i.ytimg.com/vi/22uVx5GruWU/hqdefault.jpg",
-      "videoTitle": "돈 있어도 못 쓰는 AI…올트먼이 쥔 ‘지능 배분권’ | 김인엽의 실리콘밸리나우",
-      "publishedAt": "2026-12-31T09:00:13+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=ezwd13JDtHs",
+      "thumbUrl": "https://i.ytimg.com/vi/ezwd13JDtHs/hqdefault.jpg",
+      "videoTitle": "[박신영의 개장전 요것만-12월31일] 트럼프의 연말 기습…인플레 더 불붙나 | 팔란티어, 내년 두 배 성장할 사업은?",
+      "publishedAt": "2026-12-31T15:07:24+00:00"
     },
     {
       "id": "moneyinside",
