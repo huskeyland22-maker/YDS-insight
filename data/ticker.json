@@ -1,7 +1,7 @@
 [
   {
     "symbol": "USDKRW",
-    "price": 1335.15,
+    "price": 1328.6,
     "change": -0.15
   },
   {
@@ -21,8 +21,8 @@
   },
   {
     "symbol": "DXY",
-    "price": 106.99,
-    "change": 0.17
+    "price": 106.94,
+    "change": -0.05
   },
   {
     "symbol": "US10Y",
@@ -31,7 +31,7 @@
   },
   {
     "symbol": "VIX",
-    "price": 15.55,
-    "change": 0.12
+    "price": 16.82,
+    "change": 1.27
   }
 ]
