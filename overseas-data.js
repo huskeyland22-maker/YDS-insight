@@ -1,39 +1,39 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2027.01.01 10:16 KST (자동 업데이트)",
+  "updatedAt": "2027.01.01 12:49 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
-      "p1d": "-4.78%",
-      "p1w": "-7.16%",
-      "p1m": "-10.56%",
-      "mdd": "-88.22%",
+      "p1d": "-4.86%",
+      "p1w": "-15.86%",
+      "p1m": "-26.21%",
+      "mdd": "-88.80%",
       "updatedAt": "2027.01.01"
     },
     {
       "symbol": "TQQQ",
-      "p1d": "-2.24%",
-      "p1w": "-0.50%",
-      "p1m": "+2.88%",
-      "mdd": "-40.59%",
+      "p1d": "-3.42%",
+      "p1w": "-6.83%",
+      "p1m": "-5.80%",
+      "mdd": "-42.62%",
       "updatedAt": "2027.01.01"
     },
     {
       "symbol": "SSO",
-      "p1d": "-1.81%",
-      "p1w": "-0.21%",
-      "p1m": "-1.21%",
-      "mdd": "-14.53%",
+      "p1d": "-1.86%",
+      "p1w": "-3.24%",
+      "p1m": "-4.85%",
+      "mdd": "-16.12%",
       "updatedAt": "2027.01.01"
     }
   ],
   "flow": {
-    "updatedAt": "2027.01.01 10:16 KST (자동 업데이트)",
+    "updatedAt": "2027.01.01 12:49 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
         "label": "엔캐리 압력",
-        "value": "USDJPY 162.43",
-        "delta": "-0.19%",
+        "value": "USDJPY 162.86",
+        "delta": "+0.27%",
         "tone": "up"
       },
       {
@@ -46,29 +46,29 @@ window.OVERSEAS_DATA = {
       {
         "id": "qqq_tlt",
         "label": "기관 프록시",
-        "value": "QQQ/TLT 8.458",
-        "delta": "-0.40%",
-        "tone": "down"
+        "value": "QQQ/TLT 8.517",
+        "delta": "+0.69%",
+        "tone": "up"
       },
       {
         "id": "hyg_lqd",
         "label": "신용 체력",
-        "value": "HYG/LQD 0.741",
-        "delta": "-0.16%",
-        "tone": "down"
+        "value": "HYG/LQD 0.744",
+        "delta": "+0.42%",
+        "tone": "up"
       },
       {
         "id": "vix_hy",
         "label": "리스크 선호",
-        "value": "VIX 16.82 / HY 3.56%",
-        "delta": "VIX +1.27% · HY +0.05%",
+        "value": "VIX 17.69 / HY 3.56%",
+        "delta": "VIX +0.87% · HY +0.05%",
         "tone": "up"
       }
     ],
     "regime": {
-      "score": 42,
-      "state": "Neutral",
-      "action": "중립 비중 유지, 이벤트 확인 후 대응",
+      "score": 74,
+      "state": "Risk-on",
+      "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
         {
           "d": "2026.12.26",
@@ -96,7 +96,7 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2027.01.01",
-          "s": 42
+          "s": 74
         }
       ]
     }
@@ -107,43 +107,43 @@ window.OVERSEAS_DATA = {
         "id": "energy",
         "label": "에너지",
         "symbol": "XLE",
-        "p1d": "-0.70%",
-        "p1w": "+1.99%",
-        "p1m": "+0.72%",
-        "score": 0.9
+        "p1d": "+0.11%",
+        "p1w": "+1.95%",
+        "p1m": "-0.55%",
+        "score": 0.5
       },
       {
         "id": "ai-growth",
         "label": "AI/성장",
         "symbol": "QQQ",
-        "p1d": "-0.75%",
-        "p1w": "+0.07%",
-        "p1m": "+1.74%",
-        "score": 0.7
-      },
-      {
-        "id": "semiconductor",
-        "label": "반도체",
-        "symbol": "SOXX",
-        "p1d": "-1.54%",
-        "p1w": "-1.98%",
-        "p1m": "-0.07%",
-        "score": -1
+        "p1d": "-1.06%",
+        "p1w": "-2.18%",
+        "p1m": "-1.12%",
+        "score": -1.5
       },
       {
         "id": "financials",
         "label": "금융",
         "symbol": "XLF",
         "p1d": "-0.96%",
-        "p1w": "+0.33%",
-        "p1m": "-2.53%",
-        "score": -1.2
+        "p1w": "-1.12%",
+        "p1m": "-3.41%",
+        "score": -2.1
+      },
+      {
+        "id": "semiconductor",
+        "label": "반도체",
+        "symbol": "SOXX",
+        "p1d": "-1.56%",
+        "p1w": "-5.21%",
+        "p1m": "-6.34%",
+        "score": -5
       }
     ],
     "weeklySummary": [
-      "국면: Neutral (42/100) · 중립 비중 유지, 이벤트 확인 후 대응",
-      "강세 섹터: 에너지(XLE) +1.99% / +0.72%",
-      "약세 섹터: 금융(XLF) +0.33% / -2.53%"
+      "국면: Risk-on (74/100) · 성장/섹터 ETF는 눌림 분할 접근",
+      "강세 섹터: 에너지(XLE) +1.95% / -0.55%",
+      "약세 섹터: 반도체(SOXX) -5.21% / -6.34%"
     ]
   }
 };
