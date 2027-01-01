@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027.01.01 12:49 KST (자동 업데이트)",
+  "updatedAt": "2027.01.01 20:34 KST (자동 업데이트)",
   "items": [
     {
       "label": "KOSPI",
@@ -27,8 +27,8 @@
     },
     {
       "label": "Dollar Index",
-      "value": "107.45",
-      "delta": "+0.42%",
+      "value": "107.44",
+      "delta": "+0.41%",
       "direction": "up"
     },
     {

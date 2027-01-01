@@ -1,15 +1,15 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2027.01.01 12:49 KST (자동 업데이트)",
+  "updatedAt": "2027.01.01 20:35 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
       "name": "경제 읽어주는 남자",
       "channelUrl": "https://www.youtube.com/channel/UC3pfEoxaRDT6hvZZjpHu7Tg",
       "latestUrl": "https://www.youtube.com/@%EA%B2%BD%EC%9D%BD%EB%82%A8_%EA%B9%80%EA%B4%91%EC%84%9DTV/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=8zy0FQJz6SE",
-      "thumbUrl": "https://i.ytimg.com/vi/8zy0FQJz6SE/hqdefault.jpg",
-      "videoTitle": "AI발 금융위기 오는가?_경제읽어주는남자",
-      "publishedAt": "2027-01-01T03:05:28+00:00"
+      "videoUrl": "https://www.youtube.com/watch?v=FDXOu_iU3O0",
+      "thumbUrl": "https://i.ytimg.com/vi/FDXOu_iU3O0/hqdefault.jpg",
+      "videoTitle": "관세보다 수출통제가 무서운 이유 : 2027년 세계 경제를 뒤흔들 최대 변수 | 김광석의 북리뷰 | 돈의 역류 2027년 경제전망 [4편]",
+      "publishedAt": "2027-01-01T09:05:28+00:00"
     },
     {
       "id": "sbs-explained",
@@ -26,10 +26,10 @@ window.YOUTUBE_DATA = {
       "name": "한경 글로벌 마켓",
       "channelUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA",
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=s-iNcadU6Ig",
-      "thumbUrl": "https://i.ytimg.com/vi/s-iNcadU6Ig/hqdefault.jpg",
-      "videoTitle": "대표 영상",
-      "publishedAt": ""
+      "videoUrl": "https://www.youtube.com/watch?v=RkG5y8QEN_E",
+      "thumbUrl": "https://i.ytimg.com/vi/RkG5y8QEN_E/hqdefault.jpg",
+      "videoTitle": "[박신영의 클로징벨 요것만-1월1일] AI로 뜨거웠던 2026년, 싸늘한 마무리 | 앤트로픽 급락…안전이 독 됐나",
+      "publishedAt": "2026-12-31T21:51:08+00:00"
     },
     {
       "id": "moneyinside",
@@ -56,10 +56,10 @@ window.YOUTUBE_DATA = {
       "name": "간단경제한스푼",
       "channelUrl": "https://www.youtube.com/channel/UChuu3KaoDnyttfN10GG169Q",
       "latestUrl": "https://www.youtube.com/@%EA%B0%84%EB%8B%A8%EA%B2%BD%EC%A0%9C%ED%95%9C%EC%8A%A4%ED%91%BC/videos",
-      "videoUrl": "https://www.youtube.com/watch?v=JLZ_MI5GPJ0",
-      "thumbUrl": "https://i.ytimg.com/vi/JLZ_MI5GPJ0/hqdefault.jpg",
-      "videoTitle": "대표 영상",
-      "publishedAt": ""
+      "videoUrl": "https://www.youtube.com/watch?v=9eJYOQhDAo4",
+      "thumbUrl": "https://i.ytimg.com/vi/9eJYOQhDAo4/hqdefault.jpg",
+      "videoTitle": "미국 일본이 70년간 숨겨온 우주의 진짜 비밀 소재 없이는 우주도 없다, 대한민국의 도전이 시작됐습니다",
+      "publishedAt": "2026-08-17T11:15:04+00:00"
     }
   ]
 };
