@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2027.01.02 19:40 KST (자동 업데이트)",
+  "updatedAt": "2027.01.03 00:11 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -7,7 +7,7 @@ window.OVERSEAS_DATA = {
       "p1w": "-15.86%",
       "p1m": "-26.21%",
       "mdd": "-88.80%",
-      "updatedAt": "2027.01.02"
+      "updatedAt": "2027.01.03"
     },
     {
       "symbol": "TQQQ",
@@ -15,7 +15,7 @@ window.OVERSEAS_DATA = {
       "p1w": "-6.83%",
       "p1m": "-5.80%",
       "mdd": "-42.62%",
-      "updatedAt": "2027.01.02"
+      "updatedAt": "2027.01.03"
     },
     {
       "symbol": "SSO",
@@ -23,11 +23,11 @@ window.OVERSEAS_DATA = {
       "p1w": "-3.24%",
       "p1m": "-4.85%",
       "mdd": "-16.12%",
-      "updatedAt": "2027.01.02"
+      "updatedAt": "2027.01.03"
     }
   ],
   "flow": {
-    "updatedAt": "2027.01.02 19:40 KST (자동 업데이트)",
+    "updatedAt": "2027.01.03 00:11 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
@@ -71,10 +71,6 @@ window.OVERSEAS_DATA = {
       "action": "성장/섹터 ETF는 눌림 분할 접근",
       "history": [
         {
-          "d": "2026.12.27",
-          "s": 90
-        },
-        {
           "d": "2026.12.28",
           "s": 90
         },
@@ -96,6 +92,10 @@ window.OVERSEAS_DATA = {
         },
         {
           "d": "2027.01.02",
+          "s": 74
+        },
+        {
+          "d": "2027.01.03",
           "s": 74
         }
       ]
