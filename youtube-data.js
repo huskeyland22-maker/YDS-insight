@@ -1,5 +1,5 @@
 window.YOUTUBE_DATA = {
-  "updatedAt": "2027.01.02 19:40 KST (자동 업데이트)",
+  "updatedAt": "2027.01.03 01:41 KST (자동 업데이트)",
   "items": [
     {
       "id": "kyungiknam",
@@ -28,7 +28,7 @@ window.YOUTUBE_DATA = {
       "latestUrl": "https://www.youtube.com/channel/UCWskYkV4c4S9D__rsfOl2JA/videos",
       "videoUrl": "https://www.youtube.com/watch?v=7pJCohq1Bvo",
       "thumbUrl": "https://i.ytimg.com/vi/7pJCohq1Bvo/hqdefault.jpg",
-      "videoTitle": "[긴급 플러스라이브-1월2일] 트럼프, 새해 첫날 이란 대규모 공습쿠바 2차 공습도 준비",
+      "videoTitle": "[플러스라이브] 트럼프, 새해 첫날 이란 대규모 공격...월가, 블랙먼데이 충격 대비",
       "publishedAt": "2027-01-02T00:10:05+00:00"
     },
     {

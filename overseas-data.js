@@ -1,5 +1,5 @@
 window.OVERSEAS_DATA = {
-  "updatedAt": "2027.01.03 00:11 KST (자동 업데이트)",
+  "updatedAt": "2027.01.03 01:41 KST (자동 업데이트)",
   "items": [
     {
       "symbol": "SOXL",
@@ -27,7 +27,7 @@ window.OVERSEAS_DATA = {
     }
   ],
   "flow": {
-    "updatedAt": "2027.01.03 00:11 KST (자동 업데이트)",
+    "updatedAt": "2027.01.03 01:41 KST (자동 업데이트)",
     "items": [
       {
         "id": "usdjpy",
